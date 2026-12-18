@@ -1,0 +1,891 @@
+"use client";
+
+import dynamic from "next/dynamic";
+
+function LabSkeleton({ label }: { label: string }) {
+  return (
+    <div className="my-8 flex h-64 items-center justify-center rounded-2xl border border-border bg-surface-muted/40 text-xs text-muted">
+      {label} লোড হচ্ছে...
+    </div>
+  );
+}
+
+export const ProjectileMotionLab = dynamic(
+  () =>
+    import("@/components/simulations/science/ProjectileMotionLab").then(
+      (mod) => mod.ProjectileMotionLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="প্রাসের গতি সিমুলেটর" />,
+  }
+);
+
+export const Projectile3DLab = dynamic(
+  () =>
+    import("@/components/simulations/science/Projectile3DLab").then(
+      (mod) => mod.Projectile3DLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="৩ডি প্রাস গতি সিন" />,
+  }
+);
+
+export const WaveInterferenceLab = dynamic(
+  () =>
+    import("@/components/simulations/science/WaveInterferenceLab").then(
+      (mod) => mod.WaveInterferenceLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="তরঙ্গ ও উপরিপাতন ল্যাব" />,
+  }
+);
+
+export const AtomicOrbitalLab = dynamic(
+  () =>
+    import("@/components/simulations/science/AtomicOrbitalLab").then(
+      (mod) => mod.AtomicOrbitalLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="বোর পরমাণু মডেল ল্যাব" />,
+  }
+);
+
+export const BohrAtom3DLab = dynamic(
+  () =>
+    import("@/components/simulations/science/BohrAtom3DLab").then(
+      (mod) => mod.BohrAtom3DLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="৩ডি বোর পরমাণু সিন" />,
+  }
+);
+
+export const AccelerationLab = dynamic(
+  () =>
+    import("@/components/simulations/science/AccelerationLab").then(
+      (mod) => mod.AccelerationLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="ত্বরণ ও গতি গ্রাফ ল্যাব" />,
+  }
+);
+
+export const RiyadBikeAnimation = dynamic(
+  () =>
+    import("@/components/simulations/science/RiyadBikeAnimation").then(
+      (mod) => mod.RiyadBikeAnimation
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="রিয়াদের বাইক অ্যানিমেশন" />,
+  }
+);
+
+export const RiyadMotionAnimation = dynamic(
+  () =>
+    import("@/components/simulations/science/RiyadMotionAnimation").then(
+      (mod) => mod.RiyadMotionAnimation
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="গতির প্রকারভেদ অ্যানিমেশন" />,
+  }
+);
+
+export const FirstEquationAnimation = dynamic(
+  () =>
+    import("@/components/simulations/science/FirstEquationAnimation").then(
+      (mod) => mod.FirstEquationAnimation
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="v = u + at অ্যানিমেশন" />,
+  }
+);
+
+export const SecondEquationAnimation = dynamic(
+  () =>
+    import("@/components/simulations/science/SecondEquationAnimation").then(
+      (mod) => mod.SecondEquationAnimation
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="s = ut + ½at² অ্যানিমেশন" />,
+  }
+);
+
+export const ThirdEquationAnimation = dynamic(
+  () =>
+    import("@/components/simulations/science/ThirdEquationAnimation").then(
+      (mod) => mod.ThirdEquationAnimation
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="v² = u² + 2as অ্যানিমেশন" />,
+  }
+);
+
+export const FallingBodiesAnimation = dynamic(
+  () =>
+    import("@/components/simulations/science/FallingBodiesAnimation").then(
+      (mod) => mod.FallingBodiesAnimation
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="পড়ন্ত বস্তুর সূত্র অ্যানিমেশন" />,
+  }
+);
+
+export const GalileoLawAnimation = dynamic(
+  () =>
+    import("@/components/simulations/science/GalileoLawAnimation").then(
+      (mod) => mod.GalileoLawAnimation
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="গ্যালিলিওর সূত্র অ্যানিমেশন" />,
+  }
+);
+
+export const MotionGraphsLab = dynamic(
+  () =>
+    import("@/components/simulations/science/MotionGraphsLab").then(
+      (mod) => mod.MotionGraphsLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="গতির লেখচিত্র ল্যাব" />,
+  }
+);
+
+export const JaflongMicrobusLab = dynamic(
+  () =>
+    import("@/components/simulations/science/JaflongMicrobusLab").then(
+      (mod) => mod.JaflongMicrobusLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="জাফলং মাইক্রোবাস গ্রাফ ল্যাব" />,
+  }
+);
+
+export const BusBrakingCowLab = dynamic(
+  () =>
+    import("@/components/simulations/science/BusBrakingCowLab").then(
+      (mod) => mod.BusBrakingCowLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="বাস ব্রেকিং ও দূরত্ব সিমুলেশন" />,
+  }
+);
+
+export const RiyadFootballForceLab = dynamic(
+  () =>
+    import("@/components/simulations/science/RiyadFootballForceLab").then(
+      (mod) => mod.RiyadFootballForceLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="রিয়াদের ফুটবল ও বল অ্যানিমেশন" />,
+  }
+);
+
+export const MomentumLab = dynamic(
+  () =>
+    import("@/components/simulations/science/MomentumLab").then(
+      (mod) => mod.MomentumLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="ভরবেগ (p = mv) অ্যানিমেশন" />,
+  }
+);
+
+export const CollisionLab = dynamic(
+  () =>
+    import("@/components/simulations/science/CollisionLab").then(
+      (mod) => mod.CollisionLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="সংঘর্ষ ও সংরক্ষণশীলতা ল্যাব" />,
+  }
+);
+
+export const RiyadCuriousCollisionLab = dynamic(
+  () =>
+    import("@/components/simulations/science/RiyadCuriousCollisionLab").then(
+      (mod) => mod.RiyadCuriousCollisionLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="রিয়াদের মসৃণ তলের সংঘর্ষ ল্যাব" />,
+  }
+);
+
+export const InteractiveCollisionLab = dynamic(
+  () =>
+    import("@/components/simulations/science/InteractiveCollisionLab").then(
+      (mod) => mod.InteractiveCollisionLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="ইন্টারঅ্যাক্টিভ সংঘর্ষ ও নিত্যতা ল্যাব" />,
+  }
+);
+
+export const GunRecoilLab = dynamic(
+  () =>
+    import("@/components/simulations/science/GunRecoilLab").then(
+      (mod) => mod.GunRecoilLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="বন্দুকের পশ্চাৎ বেগ অ্যানিমেশন" />,
+  }
+);
+
+export const NewtonsThreeLawsLab = dynamic(
+  () =>
+    import("@/components/simulations/science/NewtonsThreeLawsLab").then(
+      (mod) => mod.NewtonsThreeLawsLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="নিউটনের গতির ৩টি সূত্র অ্যানিমেশন" />,
+  }
+);
+
+export const GravitationalForceLab = dynamic(
+  () =>
+    import("@/components/simulations/science/GravitationalForceLab").then(
+      (mod) => mod.GravitationalForceLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="মহাকর্ষ বল সিমুলেশন" />,
+  }
+);
+
+export const FrictionTypesLab = dynamic(
+  () =>
+    import("@/components/simulations/science/FrictionTypesLab").then(
+      (mod) => mod.FrictionTypesLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="ঘর্ষণ বল ও প্রকারভেদ অ্যানিমেশন" />,
+  }
+);
+
+export const FrictionOriginLab = dynamic(
+  () =>
+    import("@/components/simulations/science/FrictionOriginLab").then(
+      (mod) => mod.FrictionOriginLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="ঘর্ষণ বলের উৎপত্তি জুম অ্যানিমেশন" />,
+  }
+);
+
+export const FundamentalForcesLab = dynamic(
+  () =>
+    import("@/components/simulations/science/FundamentalForcesLab").then(
+      (mod) => mod.FundamentalForcesLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="মৌলিক বলসমূহের অ্যানিমেশন" />,
+  }
+);
+
+export const WorkPhysicsLab = dynamic(
+  () =>
+    import("@/components/simulations/science/WorkPhysicsLab").then(
+      (mod) => mod.WorkPhysicsLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="কাজ (W = F·s·cosθ) সিমুলেশন" />,
+  }
+);
+
+export const EnergyConservationLab = dynamic(
+  () =>
+    import("@/components/simulations/science/EnergyConservationLab").then(
+      (mod) => mod.EnergyConservationLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="শক্তির রূপান্তর ও সংরক্ষণশীলতা ল্যাব" />,
+  }
+);
+
+export const SunEnergyMap = dynamic(
+  () =>
+    import("@/components/simulations/science/SunEnergyMap").then(
+      (mod) => mod.SunEnergyMap
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="সূর্য ও শক্তির উৎসের ম্যাপিং গ্রাফ" />,
+  }
+);
+
+export const KineticEnergyLab = dynamic(
+  () =>
+    import("@/components/simulations/science/KineticEnergyLab").then(
+      (mod) => mod.KineticEnergyLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="গতিশক্তি (Eₖ = ½mv²) ল্যাব" />,
+  }
+);
+
+export const PotentialEnergyLab = dynamic(
+  () =>
+    import("@/components/simulations/science/PotentialEnergyLab").then(
+      (mod) => mod.PotentialEnergyLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="বিভব শক্তি (Eₚ = mgh) ল্যাব" />,
+  }
+);
+
+export const SpringPotentialLab = dynamic(
+  () =>
+    import("@/components/simulations/science/SpringPotentialLab").then(
+      (mod) => mod.SpringPotentialLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="স্প্রিংয়ের বিভব শক্তি ল্যাব" />,
+  }
+);
+
+export const VerticalThrowEnergyLab = dynamic(
+  () =>
+    import("@/components/simulations/science/VerticalThrowEnergyLab").then(
+      (mod) => mod.VerticalThrowEnergyLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="উপরে নিক্ষিপ্ত বস্তুর শক্তি রূপান্তর" />,
+  }
+);
+
+export const EnergyConverterLab = dynamic(
+  () =>
+    import("@/components/simulations/science/EnergyConverterLab").then(
+      (mod) => mod.EnergyConverterLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="শক্তির রূপান্তর ল্যাব" />,
+  }
+);
+
+export const EnergyConservationProofLab = dynamic(
+  () =>
+    import("@/components/simulations/science/EnergyConservationProofLab").then(
+      (mod) => mod.EnergyConservationProofLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="শক্তির নিত্যতা প্রমাণ ল্যাব" />,
+  }
+);
+
+export const NuclearFissionMassEnergyLab = dynamic(
+  () =>
+    import("@/components/simulations/science/NuclearFissionMassEnergyLab").then(
+      (mod) => mod.NuclearFissionMassEnergyLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="E = mc² ও ইউরেনিয়াম-২৩৫ ফিশন ল্যাব" />,
+  }
+);
+
+export const PowerEfficiencyLab = dynamic(
+  () =>
+    import("@/components/simulations/science/PowerEfficiencyLab").then(
+      (mod) => mod.PowerEfficiencyLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="ক্ষমতা ও কর্মদক্ষতা ল্যাব" />,
+  }
+);
+
+export const PressureAreaLab = dynamic(
+  () =>
+    import("@/components/simulations/science/PressureAreaLab").then(
+      (mod) => mod.PressureAreaLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="চাপ ও ক্ষেত্রফল ল্যাব" />,
+  }
+);
+
+export const DensityFloatSinkLab = dynamic(
+  () =>
+    import("@/components/simulations/science/DensityFloatSinkLab").then(
+      (mod) => mod.DensityFloatSinkLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="ঘনত্ব ও ভাসা-ডোবা ল্যাব" />,
+  }
+);
+
+export const BuoyancyBattleLab = dynamic(
+  () =>
+    import("@/components/simulations/science/BuoyancyBattleLab").then(
+      (mod) => mod.BuoyancyBattleLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="ওজন বনাম প্লবতা ল্যাব" />,
+  }
+);
+
+export const BuoyancyStepLab = dynamic(
+  () =>
+    import("@/components/simulations/science/BuoyancyStepLab").then(
+      (mod) => mod.BuoyancyStepLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="প্লবতা ও আয়তন দখল ল্যাব" />,
+  }
+);
+
+export const NailHammerPressureLab = dynamic(
+  () =>
+    import("@/components/simulations/science/NailHammerPressureLab").then(
+      (mod) => mod.NailHammerPressureLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="পেরেক ও হাতুড়ির চাপ ল্যাব" />,
+  }
+);
+
+export const PascalHydraulicPressLab = dynamic(
+  () =>
+    import("@/components/simulations/science/PascalHydraulicPressLab").then(
+      (mod) => mod.PascalHydraulicPressLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="প্যাসকেলের সূত্র ও হাইড্রোলিক প্রেস ল্যাব" />,
+  }
+);
+
+export const PascalStepLab = dynamic(
+  () =>
+    import("@/components/simulations/science/PascalStepLab").then(
+      (mod) => mod.PascalStepLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="প্যাসকেলের ধাপসমূহ ল্যাব" />,
+  }
+);
+
+export const TorricelliBarometerLab = dynamic(
+  () =>
+    import("@/components/simulations/science/TorricelliBarometerLab").then(
+      (mod) => mod.TorricelliBarometerLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="টরিসেলির ব্যারোমিটার ল্যাব" />,
+  }
+);
+
+export const ElasticityHookesLawLab = dynamic(
+  () =>
+    import("@/components/simulations/science/ElasticityHookesLawLab").then(
+      (mod) => mod.ElasticityHookesLawLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="স্থিতিস্থাপকতা ও হুকের সূত্র ল্যাব" />,
+  }
+);
+
+export const IntermolecularElasticityLab = dynamic(
+  () =>
+    import("@/components/simulations/science/IntermolecularElasticityLab").then(
+      (mod) => mod.IntermolecularElasticityLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="আন্তঃআণবিক বল ও স্থিতিস্থাপকতা ল্যাব" />,
+  }
+);
+
+export const ElasticLimitBreakLab = dynamic(
+  () =>
+    import("@/components/simulations/science/ElasticLimitBreakLab").then(
+      (mod) => mod.ElasticLimitBreakLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="স্থিতিস্থাপক সীমা ও বিকৃতি ল্যাব" />,
+  }
+);
+
+export const ElasticVsPlasticLab = dynamic(
+  () =>
+    import("@/components/simulations/science/ElasticVsPlasticLab").then(
+      (mod) => mod.ElasticVsPlasticLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="স্থিতিস্থাপক বনাম প্লাস্টিক বস্তু ল্যাব" />,
+  }
+);
+
+export const RiyadRubberBandLab = dynamic(
+  () =>
+    import("@/components/simulations/science/RiyadRubberBandLab").then(
+      (mod) => mod.RiyadRubberBandLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="রিয়াদের রাবার ব্যান্ড পরীক্ষা" />,
+  }
+);
+
+export const StressStrainLab = dynamic(
+  () =>
+    import("@/components/simulations/science/StressStrainLab").then(
+      (mod) => mod.StressStrainLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="পীড়ন ও বিকৃতি ল্যাব" />,
+  }
+);
+
+export const StatesOfMatterLab = dynamic(
+  () =>
+    import("@/components/simulations/science/StatesOfMatterLab").then(
+      (mod) => mod.StatesOfMatterLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="পদার্থের তিন অবস্থা ল্যাব" />,
+  }
+);
+
+export const IceToSteamHeatingLab = dynamic(
+  () =>
+    import("@/components/simulations/science/IceToSteamHeatingLab").then(
+      (mod) => mod.IceToSteamHeatingLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="বরফ থেকে পানি ও বাষ্প ল্যাব" />,
+  }
+);
+
+export const PlasmaIonizationLab = dynamic(
+  () =>
+    import("@/components/simulations/science/PlasmaIonizationLab").then(
+      (mod) => mod.PlasmaIonizationLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="প্লাজমা ও আয়নীকরণ ল্যাব" />,
+  }
+);
+
+export const HeatKineticTransferLab = dynamic(
+  () =>
+    import("@/components/simulations/science/HeatKineticTransferLab").then(
+      (mod) => mod.HeatKineticTransferLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="তাপ ও গতিশক্তি ল্যাব" />,
+  }
+);
+
+export const TemperatureVsHeatLab = dynamic(
+  () =>
+    import("@/components/simulations/science/TemperatureVsHeatLab").then(
+      (mod) => mod.TemperatureVsHeatLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="তাপ ও তাপমাত্রা ল্যাব" />,
+  }
+);
+
+export const TemperatureScalesLab = dynamic(
+  () =>
+    import("@/components/simulations/science/TemperatureScalesLab").then(
+      (mod) => mod.TemperatureScalesLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="তাপমাত্রার তিনটি স্কেল ল্যাব" />,
+  }
+);
+
+export const ThermalExpansionLab = dynamic(
+  () =>
+    import("@/components/simulations/science/ThermalExpansionLab").then(
+      (mod) => mod.ThermalExpansionLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="কঠিন পদার্থের প্রসারণ ল্যাব" />,
+  }
+);
+
+export const LiquidExpansionLab = dynamic(
+  () =>
+    import("@/components/simulations/science/LiquidExpansionLab").then(
+      (mod) => mod.LiquidExpansionLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="তরলের প্রকৃত ও আপাত প্রসারণ ল্যাব" />,
+  }
+);
+
+export const GasExpansionLab = dynamic(
+  () =>
+    import("@/components/simulations/science/GasExpansionLab").then(
+      (mod) => mod.GasExpansionLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="স্থির চাপে গ্যাসের প্রসারণ ল্যাব" />,
+  }
+);
+
+export const SpecificHeatLab = dynamic(
+  () =>
+    import("@/components/simulations/science/SpecificHeatLab").then(
+      (mod) => mod.SpecificHeatLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="আপেক্ষিক তাপ ও তাপ ধারণক্ষমতা ল্যাব" />,
+  }
+);
+
+export const PressureMeltingBoilingLab = dynamic(
+  () =>
+    import("@/components/simulations/science/PressureMeltingBoilingLab").then(
+      (mod) => mod.PressureMeltingBoilingLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="গলনাঙ্ক ও স্ফুটনাঙ্কে চাপের প্রভাব ল্যাব" />,
+  }
+);
+
+export const WaveFormationLab = dynamic(
+  () =>
+    import("@/components/simulations/science/WaveFormationLab").then(
+      (mod) => mod.WaveFormationLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="তরঙ্গ সৃষ্টি ও সঞ্চালন ল্যাব" />,
+  }
+);
+
+export const PondWaveLab = dynamic(
+  () =>
+    import("@/components/simulations/science/PondWaveLab").then(
+      (mod) => mod.PondWaveLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="পুকুর, পানির অণু ও কাগজের নৌকা ল্যাব" />,
+  }
+);
+
+export const TenParticleWaveLab = dynamic(
+  () =>
+    import("@/components/simulations/science/TenParticleWaveLab").then(
+      (mod) => mod.TenParticleWaveLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="১০টি অণুতে শক্তি স্থানান্তর ল্যাব" />,
+  }
+);
+
+export const WaveQuantitiesLab = dynamic(
+  () =>
+    import("@/components/simulations/science/WaveQuantitiesLab").then(
+      (mod) => mod.WaveQuantitiesLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="তরঙ্গ-সংশ্লিষ্ট রাশি ল্যাব" />,
+  }
+);
+
+export const WaveQuantityMiniLab = dynamic(
+  () =>
+    import("@/components/simulations/science/WaveQuantityMiniLab").then(
+      (mod) => mod.WaveQuantityMiniLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="তরঙ্গ রাশি ভিজ্যুয়ালাইজার" />,
+  }
+);
+
+export const SoundWaveCharacteristicsLab = dynamic(
+  () =>
+    import("@/components/simulations/science/SoundWaveCharacteristicsLab").then(
+      (mod) => mod.SoundWaveCharacteristicsLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="শব্দ তরঙ্গ ও মানবকণ্ঠ ল্যাব" />,
+  }
+);
+
+export const SoundPropertyMiniLab = dynamic(
+  () =>
+    import("@/components/simulations/science/SoundPropertyMiniLab").then(
+      (mod) => mod.SoundPropertyMiniLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="শব্দের গুণাগুণ ল্যাব" />,
+  }
+);
+
+export const SoundSpeedMediumLab = dynamic(
+  () =>
+    import("@/components/simulations/science/SoundSpeedMediumLab").then(
+      (mod) => mod.SoundSpeedMediumLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="শব্দের বেগ, তাপমাত্রা ও ঘনত্ব ল্যাব" />,
+  }
+);
+
+export const EchoDistanceLab = dynamic(
+  () =>
+    import("@/components/simulations/science/EchoDistanceLab").then(
+      (mod) => mod.EchoDistanceLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="প্রতিধ্বনি ও ন্যূনতম দূরত্ব ল্যাব" />,
+  }
+);
+
+export const AudibleRangeLab = dynamic(
+  () =>
+    import("@/components/simulations/science/AudibleRangeLab").then(
+      (mod) => mod.AudibleRangeLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="শ্রাব্যতার পাল্লা ও আল্ট্রাসাউন্ড ল্যাব" />,
+  }
+);
+
+export const MusicalInstrumentsWaveLab = dynamic(
+  () =>
+    import("@/components/simulations/science/MusicalInstrumentsWaveLab").then(
+      (mod) => mod.MusicalInstrumentsWaveLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="বাদ্যযন্ত্রের তরঙ্গ ও সুরযুক্ত শব্দ ল্যাব" />,
+  }
+);
+
+export const HarmonyEnsembleLab = dynamic(
+  () =>
+    import("@/components/simulations/science/HarmonyEnsembleLab").then(
+      (mod) => mod.HarmonyEnsembleLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="বাদ্যযন্ত্রের ঐক্যতান ও সংগীত ল্যাব" />,
+  }
+);
+
+export const DiffusionLab = dynamic(
+  () =>
+    import("@/components/simulations/science/DiffusionLab").then(
+      (mod) => mod.DiffusionLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="ব্যাপন ও গ্রাহামের সূত্র ল্যাব" />,
+  }
+);
+
+export const GsapTimelineLab = dynamic(
+  () =>
+    import("@/components/simulations/engines/GsapTimelineLab").then(
+      (mod) => mod.GsapTimelineLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="GSAP টাইমলাইন ল্যাব" />,
+  }
+);
+
+export const ThreeSceneLab = dynamic(
+  () =>
+    import("@/components/simulations/engines/ThreeSceneLab").then(
+      (mod) => mod.ThreeSceneLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="Three.js ৩ডি সিন" />,
+  }
+);
+
+export const JsxGraphGeometryLab = dynamic(
+  () =>
+    import("@/components/simulations/engines/JsxGraphGeometryLab").then(
+      (mod) => mod.JsxGraphGeometryLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="JSXGraph জ্যামিতি বোর্ড" />,
+  }
+);
+
+export const D3KatexGraphLab = dynamic(
+  () =>
+    import("@/components/simulations/engines/D3KatexGraphLab").then(
+      (mod) => mod.D3KatexGraphLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="D3.js + KaTeX গ্রাফ ল্যাব" />,
+  }
+);

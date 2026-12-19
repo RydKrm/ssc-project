@@ -835,6 +835,116 @@ export const HarmonyEnsembleLab = dynamic(
   }
 );
 
+export const WhatIsLightLab = dynamic(
+  () =>
+    import("@/components/simulations/science/WhatIsLightLab").then(
+      (mod) => mod.WhatIsLightLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="আলো কী ও কীভাবে দেখি ল্যাব" />,
+  }
+);
+
+export const LightReflectionLab = dynamic(
+  () =>
+    import("@/components/simulations/science/LightReflectionLab").then(
+      (mod) => mod.LightReflectionLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="আলোর প্রতিফলন ও শোষণ ল্যাব" />,
+  }
+);
+
+export const RegularVsDiffusedLab = dynamic(
+  () =>
+    import("@/components/simulations/science/RegularVsDiffusedLab").then(
+      (mod) => mod.RegularVsDiffusedLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="নিয়মিত বনাম ব্যাপ্ত প্রতিফলন ল্যাব" />,
+  }
+);
+
+export const MirrorImageFormationLab = dynamic(
+  () =>
+    import("@/components/simulations/science/MirrorImageFormationLab").then(
+      (mod) => mod.MirrorImageFormationLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="আয়না ও প্রতিবিম্ব গঠন ল্যাব" />,
+  }
+);
+
+export const LawsOfReflectionLab = dynamic(
+  () =>
+    import("@/components/simulations/science/LawsOfReflectionLab").then(
+      (mod) => mod.LawsOfReflectionLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="আলোর প্রতিফলনের সূত্র ল্যাব" />,
+  }
+);
+
+export const ReflectionLawsMiniLab = dynamic(
+  () =>
+    import("@/components/simulations/science/ReflectionLawsMiniLab").then(
+      (mod) => mod.ReflectionLawsMiniLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="প্রতিফলনের সূত্র ভিজ্যুয়ালাইজার" />,
+  }
+);
+
+export const SphericalMirrorLab = dynamic(
+  () =>
+    import("@/components/simulations/science/SphericalMirrorLab").then(
+      (mod) => mod.SphericalMirrorLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="গোলীয় দর্পণ ও রাশিমালা ল্যাব" />,
+  }
+);
+
+export const ConvexMirrorImageLab = dynamic(
+  () =>
+    import("@/components/simulations/science/ConvexMirrorImageLab").then(
+      (mod) => mod.ConvexMirrorImageLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="উত্তল দর্পণে প্রতিবিম্ব ল্যাব" />,
+  }
+);
+
+export const ConcaveMirrorImageLab = dynamic(
+  () =>
+    import("@/components/simulations/science/ConcaveMirrorImageLab").then(
+      (mod) => mod.ConcaveMirrorImageLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="অবতল দর্পণে প্রতিবিম্ব ল্যাব" />,
+  }
+);
+
+export const MirrorUsesLab = dynamic(
+  () =>
+    import("@/components/simulations/science/MirrorUsesLab").then(
+      (mod) => mod.MirrorUsesLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="আয়নার ব্যবহার ও অদৃশ্য বাঁক ল্যাব" />,
+  }
+);
+
 export const DiffusionLab = dynamic(
   () =>
     import("@/components/simulations/science/DiffusionLab").then(

@@ -5,7 +5,6 @@ import { Suspense } from "react";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { ArticleHeader } from "@/components/blog/ArticleHeader";
 import { ReadingProgress } from "@/components/blog/ReadingProgress";
-import { TableOfContents } from "@/components/blog/TableOfContents";
 import { TrackSyllabus } from "@/components/blog/TrackSyllabus";
 import { siteConfig } from "@/config/site";
 import { renderPostMDX } from "@/lib/mdx";
@@ -76,21 +75,10 @@ async function PostContent({
         <ArticleHeader post={post} trackContext={trackContext} />
 
         {track && track.posts.length > 1 ? (
-          <TrackSyllabus track={track} currentSlug={post.slug} compact />
+          <TrackSyllabus track={track} currentSlug={post.slug} />
         ) : null}
 
-        <div className="grid gap-12 lg:grid-cols-[minmax(0,1fr)_240px]">
-          <article className="article-prose min-w-0">{content}</article>
-
-          <aside className="hidden lg:block">
-            <div className="sticky top-24 space-y-6">
-              {track ? (
-                <TrackSyllabus track={track} currentSlug={post.slug} />
-              ) : null}
-              <TableOfContents headings={post.headings} />
-            </div>
-          </aside>
-        </div>
+        <article className="article-prose min-w-0">{content}</article>
 
         {(prevPost || nextPost) && (
           <nav

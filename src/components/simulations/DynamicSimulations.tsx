@@ -999,3 +999,223 @@ export const D3KatexGraphLab = dynamic(
     loading: () => <LabSkeleton label="D3.js + KaTeX গ্রাফ ল্যাব" />,
   }
 );
+
+export const PhotonScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/PhotonScrollStory").then(
+      (mod) => mod.PhotonScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="ফোটন স্ক্রল স্টোরি অ্যানিমেশন" />,
+  }
+);
+
+export const LightSpectrumScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/LightSpectrumScrollStory").then(
+      (mod) => mod.LightSpectrumScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="আলোর বর্ণালি স্ক্রল স্টোরি অ্যানিমেশন" />,
+  }
+);
+
+export const LawsOfReflectionScrollStory = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/LawsOfReflectionScrollStory"
+    ).then((mod) => mod.LawsOfReflectionScrollStory),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="প্রতিফলনের সূত্র স্ক্রল ল্যাব" />,
+  }
+);
+
+export const MirrorMakingScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/MirrorMakingScrollStory").then(
+      (mod) => mod.MirrorMakingScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="কাচ থেকে আয়না তৈরি অ্যানিমেশন" />,
+  }
+);
+
+export const ImageFormationScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/ImageFormationScrollStory").then(
+      (mod) => mod.ImageFormationScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="প্রতিবিম্ব গঠন স্ক্রল ল্যাব" />,
+  }
+);
+
+export const LateralInversionScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/LateralInversionScrollStory").then(
+      (mod) => mod.LateralInversionScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="পার্শ্ব পরিবর্তন স্ক্রল ল্যাব" />,
+  }
+);
+
+export const SphericalMirrorMakingScrollStory = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/SphericalMirrorMakingScrollStory"
+    ).then((mod) => mod.SphericalMirrorMakingScrollStory),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="গোলীয় দর্পণ তৈরি স্ক্রল ল্যাব" />,
+  }
+);
+
+export const SphericalMirrorTermsScrollStory = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/SphericalMirrorTermsScrollStory"
+    ).then((mod) => mod.SphericalMirrorTermsScrollStory),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="গোলীয় দর্পণের রাশিমালা স্ক্রল ল্যাব" />,
+  }
+);
+
+export const ConvexMirrorRaysScrollStory = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/ConvexMirrorRaysScrollStory"
+    ).then((mod) => mod.ConvexMirrorRaysScrollStory),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="উত্তল দর্পণের রশ্মি-নিয়ম স্ক্রল ল্যাব" />,
+  }
+);
+
+export const ConvexMirrorImageScrollStory = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/ConvexMirrorImageScrollStory"
+    ).then((mod) => mod.ConvexMirrorImageScrollStory),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="উত্তল দর্পণে প্রতিবিম্ব স্ক্রল ল্যাব" />,
+  }
+);
+
+export const ImageNatureScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/ImageNatureScrollStory").then(
+      (mod) => mod.ImageNatureScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="প্রতিবিম্বের প্রকৃতি ও আকার স্ক্রল ল্যাব" />,
+  }
+);
+
+export const ConcaveMirrorRaysScrollStory = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/ConcaveMirrorRaysScrollStory"
+    ).then((mod) => mod.ConcaveMirrorRaysScrollStory),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="অবতল দর্পণের রশ্মি-নিয়ম স্ক্রল ল্যাব" />,
+  }
+);
+
+export const ConcaveMirrorCasesScrollStory = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/ConcaveMirrorCasesScrollStory"
+    ).then((mod) => mod.ConcaveMirrorCasesScrollStory),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="অবতল দর্পণের ৬টি অবস্থান স্ক্রল ল্যাব" />,
+  }
+);
+
+export const ConcaveMirrorUsesScrollStory = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/ConcaveMirrorUsesScrollStory"
+    ).then((mod) => mod.ConcaveMirrorUsesScrollStory),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="অবতল দর্পণের বাস্তব ব্যবহার স্ক্রল ল্যাব" />,
+  }
+);
+
+export const PlaneMirrorUsesScrollStory = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/PlaneMirrorUsesScrollStory"
+    ).then((mod) => mod.PlaneMirrorUsesScrollStory),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="সমতল আয়নার ব্যবহার স্ক্রল ল্যাব" />,
+  }
+);
+
+export const ConvexMirrorUsesScrollStory = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/ConvexMirrorUsesScrollStory"
+    ).then((mod) => mod.ConvexMirrorUsesScrollStory),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="উত্তল আয়নার ব্যবহার স্ক্রল ল্যাব" />,
+  }
+);
+
+export const MountainTurnScrollStory = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/MountainTurnScrollStory"
+    ).then((mod) => mod.MountainTurnScrollStory),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="পাহাড়ি অদৃশ্য বাঁক স্ক্রল ল্যাব" />,
+  }
+);
+
+export const PhotonReflectionScrollStory = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/PhotonReflectionScrollStory"
+    ).then((mod) => mod.PhotonReflectionScrollStory),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="ফোটন প্রতিফলন ও শোষণ স্ক্রল ল্যাব" />,
+  }
+);
+
+export const PhotonAbsorptionScrollStory = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/PhotonAbsorptionScrollStory"
+    ).then((mod) => mod.PhotonAbsorptionScrollStory),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="ফোটন শোষণ স্ক্রল ল্যাব" />,
+  }
+);
+
+export const RegularVsDiffusedScrollStory = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/RegularVsDiffusedScrollStory"
+    ).then((mod) => mod.RegularVsDiffusedScrollStory),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="নিয়মিত ও ব্যাপ্ত প্রতিফলন স্ক্রল ল্যাব" />,
+  }
+);

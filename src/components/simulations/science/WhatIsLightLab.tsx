@@ -235,7 +235,7 @@ export function WhatIsLightLab({ mode = "vision" }: { mode?: TabMode }) {
   return (
     <div
       ref={containerRef}
-      className="my-8 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900"
+      className="my-6 rounded-2xl border border-slate-200 bg-white p-3.5 shadow-sm sm:my-8 sm:p-5 dark:border-slate-800 dark:bg-slate-900"
     >
       <div className="mb-4 flex flex-wrap items-center justify-between gap-3 border-b border-slate-200 pb-3 dark:border-slate-800">
         <div>
@@ -427,7 +427,7 @@ export function WhatIsLightLab({ mode = "vision" }: { mode?: TabMode }) {
             </button>
           </div>
 
-          <div className="flex justify-center overflow-hidden rounded-xl bg-slate-950 p-3">
+          <div className="flex justify-center overflow-hidden rounded-xl bg-slate-950 p-1.5 sm:p-3">
             <svg
               viewBox="0 0 470 205"
               className="w-full max-w-2xl"
@@ -525,7 +525,7 @@ export function WhatIsLightLab({ mode = "vision" }: { mode?: TabMode }) {
             {activeBand.summary}
           </p>
 
-          <div className="flex justify-center rounded-xl bg-slate-50 p-3 dark:bg-slate-950">
+          <div className="flex justify-center rounded-xl bg-slate-50 p-1.5 sm:p-3 dark:bg-slate-950">
             <svg viewBox="0 0 470 198" className="w-full max-w-2xl" role="img" aria-label="দৃশ্যমান ও অদৃশ্য আলোর তরঙ্গদৈর্ঘ্য তুলনা">
               <line x1="38" y1="104" x2="340" y2="104" stroke="#cbd5e1" strokeWidth="1.4" strokeDasharray="4 4" />
               <path

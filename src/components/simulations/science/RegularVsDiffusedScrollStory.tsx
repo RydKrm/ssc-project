@@ -94,7 +94,7 @@ export function RegularVsDiffusedScrollStory() {
     function updateStepFromScroll() {
       const vh = window.innerHeight;
       const isDesktop = window.innerWidth >= 768;
-      const focalY = vh * (isDesktop ? 0.46 : 0.64);
+      const focalY = vh * (isDesktop ? 0.46 : 0.68);
 
       let closestIdx = 0;
       let minDist = Infinity;
@@ -203,10 +203,10 @@ export function RegularVsDiffusedScrollStory() {
   return (
     <div
       data-regular-diffused-story="true"
-      className="my-8 grid gap-6 md:grid-cols-[minmax(0,0.92fr)_minmax(0,1.25fr)] md:items-start md:gap-8"
+      className="my-6 grid gap-4 sm:my-8 md:gap-8 md:grid-cols-[minmax(0,0.92fr)_minmax(0,1.25fr)] md:items-start md:gap-8"
     >
       {/* Left column: 4 scrolling cards */}
-      <div className="order-2 space-y-4 md:order-1 md:space-y-12 md:py-6">
+      <div className="order-2 space-y-3 md:order-1 md:space-y-12 md:py-6">
         {RD_STEPS.map((step, idx) => {
           const isActive = idx === activeStep;
           const isPassed = idx < activeStep;
@@ -220,7 +220,7 @@ export function RegularVsDiffusedScrollStory() {
               type="button"
               onClick={() => scrollToStep(idx)}
               className={cn(
-                "block w-full cursor-pointer rounded-2xl border border-l-4 px-5 py-4 text-left transition-all duration-300",
+                "block w-full cursor-pointer rounded-2xl border border-l-4 px-4 py-3.5 text-left sm:px-5 sm:py-4 transition-all duration-300",
                 isActive
                   ? "border-accent/40 border-l-accent bg-accent/8 shadow-xs"
                   : isPassed
@@ -269,12 +269,12 @@ export function RegularVsDiffusedScrollStory() {
       </div>
 
       {/* Right column: sticky GSAP regular vs diffused stage */}
-      <div className="order-1 sticky top-18 z-10 md:order-2 md:top-24">
+      <div className="order-1 story-stage-sticky md:order-2">
         <div
           ref={stageRef}
-          className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm sm:p-5 dark:border-slate-800 dark:bg-slate-900"
+          className="rounded-2xl border border-slate-200 bg-white p-2.5 shadow-sm sm:p-4 md:p-5 dark:border-slate-800 dark:bg-slate-900"
         >
-          <div className="mb-3 flex items-center justify-between gap-2 border-b border-slate-200 pb-3 dark:border-slate-800">
+          <div className="mb-2 flex items-center justify-between gap-1.5 border-b border-slate-200 pb-2 sm:mb-3 sm:gap-2 sm:pb-3 dark:border-slate-800">
             <div className="min-w-0">
               <span className="text-[11px] font-bold uppercase tracking-wider text-sky-600 dark:text-sky-400">
                 GSAP অ্যানিমেশন · নিয়মিত বনাম ব্যাপ্ত প্রতিফলন
@@ -304,7 +304,7 @@ export function RegularVsDiffusedScrollStory() {
             </div>
           </div>
 
-          <div className="flex justify-center overflow-hidden rounded-xl bg-slate-950 p-3">
+          <div className="flex justify-center overflow-hidden rounded-xl bg-slate-950 p-1.5 sm:p-3">
             <svg viewBox="0 0 470 206" className="w-full" role="img" aria-label={current.title}>
               {/* Surface */}
               {!isDiffused ? (
@@ -360,7 +360,7 @@ export function RegularVsDiffusedScrollStory() {
             </svg>
           </div>
 
-          <div className="mt-3 rounded-lg bg-slate-50 px-3 py-2 text-xs font-medium text-slate-700 dark:bg-slate-800/60 dark:text-slate-300">
+          <div className="mt-3 hidden rounded-lg bg-slate-50 px-3 py-2 text-xs sm:block font-medium text-slate-700 dark:bg-slate-800/60 dark:text-slate-300">
             {current.caption}
           </div>
         </div>

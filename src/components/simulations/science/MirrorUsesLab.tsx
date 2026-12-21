@@ -193,7 +193,7 @@ export function MirrorUsesLab({ mode = "periscope" }: { mode?: LabMode }) {
   return (
     <div
       ref={containerRef}
-      className="my-8 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900"
+      className="my-6 rounded-2xl border border-slate-200 bg-white p-3.5 shadow-sm sm:my-8 sm:p-5 dark:border-slate-800 dark:bg-slate-900"
     >
       <div className="mb-3 flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 pb-3 dark:border-slate-800">
         <div>
@@ -279,7 +279,7 @@ export function MirrorUsesLab({ mode = "periscope" }: { mode?: LabMode }) {
               : "আয়নাটি ৪৫°-এর বদলে ৩০° কোণে বসালে প্রতিফলিত আলো নিচের আয়নায় না পৌঁছে নলের দেয়ালে ধাক্কা খেয়ে হারিয়ে যায়!"}
           </p>
 
-          <div className="flex justify-center overflow-hidden rounded-xl bg-slate-950 p-3">
+          <div className="flex justify-center overflow-hidden rounded-xl bg-slate-950 p-1.5 sm:p-3">
             <svg viewBox="0 0 480 220" className="w-full max-w-2xl" role="img" aria-label="৪৫ ডিগ্রি কোণে দুটি সমতল আয়না দিয়ে তৈরি পেরিস্কোপ">
               {/* Ground */}
               <line x1="20" y1="204" x2="460" y2="204" stroke="#334155" strokeWidth="1.6" />
@@ -375,7 +375,7 @@ export function MirrorUsesLab({ mode = "periscope" }: { mode?: LabMode }) {
               : "বাঁকে বড় উত্তল আয়না বসালে দৃষ্টিক্ষেত্র আরও অনেক চওড়া হয় — ফলে ওপারের গাড়ির পাশাপাশি কাছাকাছি থাকা মোটরসাইকেল বা পথচারীকেও চালক একসাথে দেখতে পান!"}
           </p>
 
-          <div className="flex justify-center overflow-hidden rounded-xl bg-slate-950 p-3">
+          <div className="flex justify-center overflow-hidden rounded-xl bg-slate-950 p-1.5 sm:p-3">
             <svg viewBox="0 0 500 228" className="w-full max-w-2xl" role="img" aria-label="পাহাড়ি রাস্তার অদৃশ্য বাঁকে আয়নার ব্যবহার">
               {/* Asphalt L-Bend Road */}
               <path d="M24,32 L362,32 L362,212 L274,212 L274,114 L24,114 Z" fill="#1e293b" stroke="#475569" strokeWidth="1.5" />

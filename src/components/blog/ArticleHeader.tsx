@@ -20,8 +20,8 @@ export function ArticleHeader({ post, trackContext }: ArticleHeaderProps) {
     trackContext?.track && trackContext.totalInTrack > 0;
 
   return (
-    <header className="mb-10 border-b border-border pb-8">
-      <div className="mb-6">
+    <header className="mb-6 border-b border-border pb-6 sm:mb-10 sm:pb-8">
+      <div className="mb-4 sm:mb-6">
         <Link
           href={`/categories/${post.categorySlug}`}
           className="inline-flex items-center gap-1.5 text-xs text-muted transition-colors hover:text-foreground"
@@ -77,11 +77,11 @@ export function ArticleHeader({ post, trackContext }: ArticleHeaderProps) {
         ) : null}
       </div>
 
-      <h1 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl lg:text-[2.55rem] lg:leading-[1.2]">
+      <h1 className="text-2xl font-bold leading-[1.3] tracking-tight text-foreground sm:text-4xl lg:text-[2.55rem] lg:leading-[1.2]">
         {post.title}
       </h1>
 
-      <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted sm:text-lg">
+      <p className="mt-3 max-w-2xl text-[15px] leading-relaxed text-muted sm:mt-4 sm:text-lg">
         {post.description}
       </p>
 

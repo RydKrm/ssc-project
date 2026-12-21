@@ -71,7 +71,7 @@ async function PostContent({
   return (
     <>
       <ReadingProgress />
-      <div className="mx-auto max-w-5xl px-4 py-10 sm:px-6 sm:py-14">
+      <div className="mx-auto max-w-5xl px-3.5 py-7 sm:px-6 sm:py-14">
         <ArticleHeader post={post} trackContext={trackContext} />
 
         {track && track.posts.length > 1 ? (
@@ -83,42 +83,46 @@ async function PostContent({
         {(prevPost || nextPost) && (
           <nav
             aria-label="ধারাবাহিক পাঠ নেভিগেশন"
-            className="mt-16 grid gap-4 border-t border-border pt-8 sm:grid-cols-2"
+            className="mt-12 grid gap-3 border-t border-border pt-7 sm:mt-16 sm:grid-cols-2 sm:gap-4 sm:pt-8"
           >
             {prevPost ? (
               <Link
                 href={`/blog/${prevPost.slug}`}
-                className="group rounded-2xl border border-border bg-surface p-4 transition-colors hover:border-border-strong"
+                className="group rounded-2xl border border-border bg-surface p-3.5 transition-colors hover:border-border-strong sm:p-4"
               >
                 <span className="inline-flex items-center gap-1 text-xs text-subtle">
-                  <ArrowLeft className="h-3 w-3" aria-hidden="true" />
-                  আগের পাঠ
-                  {prevPost.trackTitle ? ` · ${prevPost.trackTitle}` : ""}
+                  <ArrowLeft className="h-3 w-3 shrink-0" aria-hidden="true" />
+                  <span className="truncate">
+                    আগের পাঠ
+                    {prevPost.trackTitle ? ` · ${prevPost.trackTitle}` : ""}
+                  </span>
                 </span>
-                <p className="mt-1 font-medium text-foreground group-hover:text-accent">
+                <p className="mt-1 text-sm font-medium text-foreground group-hover:text-accent sm:text-base">
                   {prevPost.title}
                 </p>
               </Link>
             ) : (
-              <div />
+              <div className="hidden sm:block" />
             )}
 
             {nextPost ? (
               <Link
                 href={`/blog/${nextPost.slug}`}
-                className="group rounded-2xl border border-border bg-surface p-4 text-right transition-colors hover:border-border-strong"
+                className="group rounded-2xl border border-border bg-surface p-3.5 text-left transition-colors hover:border-border-strong sm:p-4 sm:text-right"
               >
-                <span className="inline-flex items-center justify-end gap-1 text-xs text-subtle">
-                  পরবর্তী পাঠ
-                  {nextPost.trackTitle ? ` · ${nextPost.trackTitle}` : ""}
-                  <ArrowRight className="h-3 w-3" aria-hidden="true" />
+                <span className="inline-flex items-center gap-1 text-xs text-subtle sm:justify-end">
+                  <span className="truncate">
+                    পরবর্তী পাঠ
+                    {nextPost.trackTitle ? ` · ${nextPost.trackTitle}` : ""}
+                  </span>
+                  <ArrowRight className="h-3 w-3 shrink-0" aria-hidden="true" />
                 </span>
-                <p className="mt-1 font-medium text-foreground group-hover:text-accent">
+                <p className="mt-1 text-sm font-medium text-foreground group-hover:text-accent sm:text-base">
                   {nextPost.title}
                 </p>
               </Link>
             ) : (
-              <div />
+              <div className="hidden sm:block" />
             )}
           </nav>
         )}

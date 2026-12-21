@@ -23,20 +23,20 @@ export function TrackSyllabus({ track, currentSlug }: TrackSyllabusProps) {
       : `${toBanglaDigits(track.posts.length)}টি পাঠ`;
 
   return (
-    <div className="mb-8 overflow-hidden rounded-2xl border border-border bg-surface">
+    <div className="mb-6 overflow-hidden rounded-2xl border border-border bg-surface sm:mb-8">
       <button
         type="button"
         onClick={() => setOpen((prev) => !prev)}
         aria-expanded={open}
-        className="flex w-full cursor-pointer items-center justify-between gap-3 px-4 py-3 text-left transition-colors hover:bg-surface-muted/60"
+        className="flex w-full cursor-pointer items-center justify-between gap-2.5 px-3.5 py-2.5 text-left transition-colors hover:bg-surface-muted/60 sm:gap-3 sm:px-4 sm:py-3"
       >
-        <span className="inline-flex min-w-0 items-center gap-2 text-sm font-semibold text-foreground">
+        <span className="inline-flex min-w-0 items-center gap-2 text-xs font-semibold text-foreground sm:text-sm">
           <ListOrdered className="h-4 w-4 shrink-0 text-accent" aria-hidden="true" />
           <span className="truncate">{track.title}</span>
         </span>
 
-        <span className="inline-flex shrink-0 items-center gap-2 text-xs text-muted">
-          <span className="rounded-md bg-surface-muted px-2 py-0.5 font-medium text-foreground">
+        <span className="inline-flex shrink-0 items-center gap-1.5 text-xs text-muted sm:gap-2">
+          <span className="whitespace-nowrap rounded-md bg-surface-muted px-2 py-0.5 font-medium text-foreground">
             {currentPosition}
           </span>
           <ChevronDown

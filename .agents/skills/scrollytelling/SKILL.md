@@ -44,15 +44,16 @@ Follow the established style and patterns of these existing components:
        - Upcoming (`idx > activeStep`): `border-border border-l-border bg-surface`, badge `bg-surface-muted text-muted`, tag `text-subtle`.
        - Active (`idx === activeStep`): `border-accent/40 border-l-accent bg-accent/8 shadow-xs`, badge `bg-accent text-white`, tag `text-accent`.
        - Passed (`idx < activeStep`): `border-accent/25 border-l-accent/60 bg-surface`, badge `bg-accent/15 text-accent`, tag `text-accent`.
-   - **Right column (sticky GSAP animation stage):** `order-1 sticky top-18 z-10 md:order-2 md:top-24`.
-     - White/dark-slate bordered card containing:
+   - **Right column (sticky GSAP animation stage):** `order-1 story-stage-sticky md:order-2`.
+     - White/dark-slate bordered card (`p-2.5 sm:p-4 md:p-5`) containing:
        - Header: uppercase badge (`GSAP অ্যানিমেশন · ... · ধাপ X`), active step title, and clickable dot progress indicators.
        - Optional interactive controls (e.g., sliders, presets, Play/Pause/Replay, speed buttons, or `সবগুলো দেখাও` toggle) when adapting an interactive physics lab.
-       - Dark SVG stage (`bg-slate-950 p-3 sm:p-4`) with responsive `viewBox="0 0 470 218"` (or `220`) and crisp Bangla labels.
-       - Bottom 1-line Bangla caption summarizing the active step.
+       - Dark SVG stage (`bg-slate-950 p-1.5 sm:p-3 md:p-4`) with responsive `viewBox="0 0 470 218"` (or `220`) and crisp Bangla labels.
+       - Keep secondary caption/note boxes `hidden sm:block` and verbose Play/Pause/Speed bars `hidden sm:flex` so the mobile sticky stage stays compact (~200px tall) and leaves plenty of reading space below.
+     - Note: `.story-stage-sticky` in `src/app/globals.css` sits flush under the `h-14` mobile navbar (`top: 3.5rem`), caps SVG height on portrait phones, switches to `position: static` on short landscape phones, and restores `top: 6rem` sticky on desktop.
    - **Scroll sync hook:**
      - Attach `scroll` and `resize` listeners throttled via `window.requestAnimationFrame`.
-     - Pick the step card whose vertical center is closest to `focalY = window.innerHeight * (isDesktop ? 0.46 : 0.64)` (where `isDesktop = window.innerWidth >= 768`).
+     - Pick the step card whose vertical center is closest to `focalY = window.innerHeight * (isDesktop ? 0.46 : 0.68)` (where `isDesktop = window.innerWidth >= 768`).
      - Do **not** short-circuit with `prefers-reduced-motion: reduce`, since scroll-linked step switching and color changes are core requested behavior.
    - **GSAP animation scope:**
      - Scope `useGSAP` to `stageRef` with `dependencies: [activeStep, ...]` and `revertOnUpdate: true` so switching steps cleanly kills old animations.

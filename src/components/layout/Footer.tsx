@@ -17,7 +17,7 @@ export function Footer() {
           </p>
         </div>
 
-        <div className="flex flex-wrap items-center gap-5 text-xs">
+        <div className="flex flex-wrap items-center gap-x-4 gap-y-2.5 text-xs sm:gap-5">
           <Link href="/blog" className="transition-colors hover:text-foreground">
             সকল পাঠ
           </Link>

@@ -197,7 +197,7 @@ export function ConvexMirrorRaysScrollStory() {
     function updateStepFromScroll() {
       const vh = window.innerHeight;
       const isDesktop = window.innerWidth >= 768;
-      const focalY = vh * (isDesktop ? 0.46 : 0.64);
+      const focalY = vh * (isDesktop ? 0.46 : 0.68);
 
       let closestIdx = 0;
       let minDist = Infinity;
@@ -438,10 +438,10 @@ export function ConvexMirrorRaysScrollStory() {
   return (
     <div
       data-convex-rays-story="true"
-      className="my-8 grid gap-6 md:grid-cols-[minmax(0,0.92fr)_minmax(0,1.25fr)] md:items-start md:gap-8"
+      className="my-6 grid gap-4 sm:my-8 md:gap-8 md:grid-cols-[minmax(0,0.92fr)_minmax(0,1.25fr)] md:items-start md:gap-8"
     >
       {/* Left column: 4 scrolling rule steps */}
-      <div className="order-2 space-y-4 md:order-1 md:space-y-12 md:py-6">
+      <div className="order-2 space-y-3 md:order-1 md:space-y-12 md:py-6">
         {RULE_STEPS.map((step, idx) => {
           const isActive = !showAll && idx === activeStep;
           const isPassed = idx < activeStep;
@@ -455,7 +455,7 @@ export function ConvexMirrorRaysScrollStory() {
               type="button"
               onClick={() => scrollToStep(idx)}
               className={cn(
-                "block w-full cursor-pointer rounded-2xl border border-l-4 px-5 py-4 text-left transition-all duration-300",
+                "block w-full cursor-pointer rounded-2xl border border-l-4 px-4 py-3.5 text-left sm:px-5 sm:py-4 transition-all duration-300",
                 isActive
                   ? "border-accent/40 border-l-accent bg-accent/8 shadow-xs"
                   : isPassed
@@ -509,12 +509,12 @@ export function ConvexMirrorRaysScrollStory() {
       </div>
 
       {/* Right column: sticky GSAP convex mirror rays lab */}
-      <div className="order-1 sticky top-18 z-10 md:order-2 md:top-24">
+      <div className="order-1 story-stage-sticky md:order-2">
         <div
           ref={stageRef}
-          className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm sm:p-5 dark:border-slate-800 dark:bg-slate-900"
+          className="rounded-2xl border border-slate-200 bg-white p-2.5 shadow-sm sm:p-4 md:p-5 dark:border-slate-800 dark:bg-slate-900"
         >
-          <div className="mb-3 flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 pb-3 dark:border-slate-800">
+          <div className="mb-2 flex flex-wrap items-center justify-between gap-1.5 border-b border-slate-200 pb-2 sm:mb-3 sm:gap-2 sm:pb-3 dark:border-slate-800">
             <div className="min-w-0">
               <span className="text-[11px] font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">
                 GSAP অ্যানিমেশন · উত্তল দর্পণের রশ্মি-নিয়ম
@@ -540,11 +540,11 @@ export function ConvexMirrorRaysScrollStory() {
             </button>
           </div>
 
-          <div className="mb-3 rounded-xl bg-emerald-50 px-3.5 py-2 text-xs font-semibold text-emerald-950 dark:bg-emerald-950/35 dark:text-emerald-200">
+          <div className="mb-2 hidden rounded-xl sm:mb-3 sm:block bg-emerald-50 px-3.5 py-2 text-xs font-semibold text-emerald-950 dark:bg-emerald-950/35 dark:text-emerald-200">
             {activeNote}
           </div>
 
-          <div className="flex justify-center overflow-hidden rounded-xl bg-slate-950 p-3">
+          <div className="flex justify-center overflow-hidden rounded-xl bg-slate-950 p-1.5 sm:p-3">
             <svg
               viewBox="0 0 500 228"
               className="w-full"
@@ -716,7 +716,7 @@ export function ConvexMirrorRaysScrollStory() {
           </div>
 
           {/* Playback & Speed Controls */}
-          <div className="mt-3 flex flex-wrap items-center justify-between gap-2 border-t border-slate-200 pt-3 dark:border-slate-800">
+          <div className="mt-3 hidden flex-wrap items-center justify-between gap-2 border-t border-slate-200 pt-3 sm:flex dark:border-slate-800">
             <div className="flex items-center gap-2">
               <button
                 type="button"

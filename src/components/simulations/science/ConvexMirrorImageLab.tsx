@@ -383,7 +383,7 @@ export function ConvexMirrorImageLab({ mode = "image" }: { mode?: LabMode }) {
   return (
     <div
       ref={containerRef}
-      className="my-8 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900"
+      className="my-6 rounded-2xl border border-slate-200 bg-white p-3.5 shadow-sm sm:my-8 sm:p-5 dark:border-slate-800 dark:bg-slate-900"
     >
       <div className="mb-3 flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 pb-3 dark:border-slate-800">
         <div>
@@ -446,7 +446,7 @@ export function ConvexMirrorImageLab({ mode = "image" }: { mode?: LabMode }) {
             {RULE_NOTES[activeRule]}
           </p>
 
-          <div className="flex justify-center overflow-hidden rounded-xl bg-slate-950 p-3">
+          <div className="flex justify-center overflow-hidden rounded-xl bg-slate-950 p-1.5 sm:p-3">
             <svg viewBox="0 0 500 228" className="w-full max-w-2xl" role="img" aria-label="উত্তল দর্পণে প্রতিবিম্ব গঠনের তিনটি আলোকরশ্মির নিয়ম">
               {/* Principal Axis */}
               <line x1="22" y1={cy} x2="476" y2={cy} stroke="#475569" strokeWidth="1.4" strokeDasharray="6 4" />
@@ -527,7 +527,7 @@ export function ConvexMirrorImageLab({ mode = "image" }: { mode?: LabMode }) {
               : "বস্তু অসীম দূরত্বে থাকলে সমান্তরাল রশ্মিগুচ্ছ উত্তল দর্পণে প্রতিফলিত হয়ে ছড়িয়ে যায় এবং ঠিক ফোকাস (F) বিন্দুতে অত্যন্ত ছোট (বিন্দুবৎ) প্রতিবিম্ব তৈরি করে!"}
           </p>
 
-          <div className="flex justify-center overflow-hidden rounded-xl bg-slate-950 p-3">
+          <div className="flex justify-center overflow-hidden rounded-xl bg-slate-950 p-1.5 sm:p-3">
             <svg viewBox="0 0 500 228" className="w-full max-w-2xl" role="img" aria-label="উত্তল দর্পণে প্রতিবিম্বের অবস্থান, আকৃতি ও প্রকৃতি">
               {/* Principal Axis */}
               <line x1="22" y1={cy} x2="476" y2={cy} stroke="#475569" strokeWidth="1.4" strokeDasharray="6 4" />
@@ -633,7 +633,7 @@ export function ConvexMirrorImageLab({ mode = "image" }: { mode?: LabMode }) {
             দুটো আয়নার আকার ঠিক সমান হলেও সমতল আয়না কেবল সরু জায়গা দেখায় (পাশের গাড়িটি মিস হয়!), কিন্তু উত্তল আয়নার ফোলা পৃষ্ঠ অনেক বড় দৃষ্টিক্ষেত্র (Wide Field of View) দেওয়ায় পাশের লেনের গাড়িও স্পষ্ট ধরা পড়ে!
           </p>
 
-          <div className="flex justify-center overflow-hidden rounded-xl bg-slate-950 p-3">
+          <div className="flex justify-center overflow-hidden rounded-xl bg-slate-950 p-1.5 sm:p-3">
             <svg viewBox="0 0 500 212" className="w-full max-w-2xl" role="img" aria-label="সমতল বনাম উত্তল দর্পণের দৃষ্টিক্ষেত্র তুলনা">
               <line x1="250" y1="12" x2="250" y2="198" stroke="#1e293b" strokeWidth="1.5" strokeDasharray="4 4" />
 

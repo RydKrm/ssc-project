@@ -37,7 +37,7 @@ export function MathBlock({
   return (
     <figure
       className={cn(
-        "my-6 rounded-xl border border-border bg-surface px-5 py-4 shadow-xs",
+        "my-5 max-w-full overflow-hidden rounded-xl border border-border bg-surface px-3 py-3 shadow-xs sm:my-6 sm:px-5 sm:py-4",
         className
       )}
     >

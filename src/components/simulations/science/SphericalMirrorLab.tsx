@@ -342,7 +342,7 @@ export function SphericalMirrorLab({ mode = "types" }: { mode?: LabMode }) {
   return (
     <div
       ref={containerRef}
-      className="my-8 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900"
+      className="my-6 rounded-2xl border border-slate-200 bg-white p-3.5 shadow-sm sm:my-8 sm:p-5 dark:border-slate-800 dark:bg-slate-900"
     >
       <div className="mb-3 flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 pb-3 dark:border-slate-800">
         <div>
@@ -449,7 +449,7 @@ export function SphericalMirrorLab({ mode = "types" }: { mode?: LabMode }) {
             </p>
           )}
 
-          <div className="flex justify-center overflow-hidden rounded-xl bg-slate-950 p-3">
+          <div className="flex justify-center overflow-hidden rounded-xl bg-slate-950 p-1.5 sm:p-3">
             {typesView === "compare" ? (
               <svg viewBox="0 0 500 212" className="w-full max-w-2xl" role="img" aria-label="অবতল ও উত্তল দর্পণে আলোর প্রতিফলন তুলনা">
                 {/* Divider */}
@@ -622,7 +622,7 @@ export function SphericalMirrorLab({ mode = "types" }: { mode?: LabMode }) {
             {TERM_NOTES[activeTerm]}
           </p>
 
-          <div className="flex justify-center overflow-hidden rounded-xl bg-slate-950 p-3">
+          <div className="flex justify-center overflow-hidden rounded-xl bg-slate-950 p-1.5 sm:p-3">
             <svg viewBox="0 0 500 236" className="w-full max-w-2xl" role="img" aria-label="গোলীয় দর্পণের বিভিন্ন রাশি: মেরু, বক্রতার কেন্দ্র, ব্যাসার্ধ, প্রধান অক্ষ, ফোকাস ও উন্মেষ">
               {/* Principal Axis */}
               <line

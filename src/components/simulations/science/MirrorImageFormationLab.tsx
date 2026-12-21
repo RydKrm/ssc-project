@@ -342,7 +342,7 @@ export function MirrorImageFormationLab({ mode = "image" }: { mode?: LabMode }) 
   return (
     <div
       ref={containerRef}
-      className="my-8 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900"
+      className="my-6 rounded-2xl border border-slate-200 bg-white p-3.5 shadow-sm sm:my-8 sm:p-5 dark:border-slate-800 dark:bg-slate-900"
     >
       <div className="mb-3 flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 pb-3 dark:border-slate-800">
         <div>
@@ -417,7 +417,7 @@ export function MirrorImageFormationLab({ mode = "image" }: { mode?: LabMode }) 
               : "সাধারণ কাচের পিছনে প্রলেপ না থাকলে বেশিরভাগ আলো কাচ ভেদ করে সোজা ওপারে চলে যায় — তাই স্পষ্ট আয়নার মতো প্রতিফলন হয় না।"}
           </p>
 
-          <div className="flex justify-center overflow-hidden rounded-xl bg-slate-950 p-3">
+          <div className="flex justify-center overflow-hidden rounded-xl bg-slate-950 p-1.5 sm:p-3">
             <svg viewBox="0 0 470 205" className="w-full max-w-2xl" role="img" aria-label="সাধারণ কাচ বনাম রুপালি প্রলেপ দেওয়া আয়নায় আলোর পথ">
               {/* Vertical Glass Slab */}
               <rect x="228" y="34" width="14" height="140" rx="2" fill="#bae6fd" opacity="0.5" stroke="#38bdf8" strokeWidth="1.5" />
@@ -474,7 +474,7 @@ export function MirrorImageFormationLab({ mode = "image" }: { mode?: LabMode }) 
             বস্তু থেকে আলো আয়নায় ধাক্কা খেয়ে চোখে ঢোকে। চোখ সেই আলোকে সোজা পেছনে বাড়িয়ে দিলে আয়নার ঠিক ভেতরে সমান দূরত্বে প্রতিবিম্ব দেখতে পায়!
           </p>
 
-          <div className="flex justify-center overflow-hidden rounded-xl bg-slate-950 p-3">
+          <div className="flex justify-center overflow-hidden rounded-xl bg-slate-950 p-1.5 sm:p-3">
             <svg viewBox="0 0 470 218" className="w-full max-w-2xl" role="img" aria-label="সমতল আয়নায় আলোর প্রতিফলনে প্রতিবিম্ব গঠন">
               {/* Mirror line at x = 240 */}
               <rect x={mirrorX - 3} y="24" width="6" height="150" fill="#bae6fd" stroke="#0284c7" strokeWidth="1.5" />
@@ -645,7 +645,7 @@ export function MirrorImageFormationLab({ mode = "image" }: { mode?: LabMode }) 
             দেয়ালে লাগানো আয়নাটি স্থির! ব্যক্তির উচ্চতা (H) বাড়িয়ে দেখো — আয়নার দৈর্ঘ্য যদি ব্যক্তির উচ্চতার অর্ধেকের (H/২) চেয়ে কম হয়, তবে মাথা বা পায়ের আলো আয়নার বাইরে দেয়ালে গিয়ে ধাক্কা খায় এবং পুরো শরীর দেখা যায় না!
           </p>
 
-          <div className="flex justify-center overflow-hidden rounded-xl bg-slate-950 p-3">
+          <div className="flex justify-center overflow-hidden rounded-xl bg-slate-950 p-1.5 sm:p-3">
             <svg
               viewBox="0 0 470 218"
               className="w-full max-w-2xl"
@@ -862,7 +862,7 @@ export function MirrorImageFormationLab({ mode = "image" }: { mode?: LabMode }) 
               : "ওপর-নিচ নয় — আয়না মূলত সামনে-পেছনে উল্টে দেয়! তুমি আয়নার দিকে মুখ করলে প্রতিবিম্বটি তোমার দিকে মুখ করে তাকায় — তাই একই পাশের লাল হাতটি ওর ডান থেকে বাম হয়ে যায়!"}
           </p>
 
-          <div className="flex justify-center overflow-hidden rounded-xl bg-slate-950 p-3">
+          <div className="flex justify-center overflow-hidden rounded-xl bg-slate-950 p-1.5 sm:p-3">
             <svg viewBox="0 0 470 205" className="w-full max-w-2xl" role="img" aria-label="সমতল দর্পণে প্রতিবিম্বের পার্শ্ব পরিবর্তন">
               {/* Mirror at x=240 */}
               <rect x={mirrorX - 3} y="24" width="6" height="146" fill="#bae6fd" stroke="#0284c7" strokeWidth="1.5" />

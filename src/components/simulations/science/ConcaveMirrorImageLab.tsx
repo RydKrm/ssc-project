@@ -484,7 +484,7 @@ export function ConcaveMirrorImageLab({ mode = "image" }: { mode?: LabMode }) {
   return (
     <div
       ref={containerRef}
-      className="my-8 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900"
+      className="my-6 rounded-2xl border border-slate-200 bg-white p-3.5 shadow-sm sm:my-8 sm:p-5 dark:border-slate-800 dark:bg-slate-900"
     >
       <div className="mb-3 flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 pb-3 dark:border-slate-800">
         <div>
@@ -558,7 +558,7 @@ export function ConcaveMirrorImageLab({ mode = "image" }: { mode?: LabMode }) {
             {RULE_NOTES[activeRule]}
           </p>
 
-          <div className="flex justify-center overflow-hidden rounded-xl bg-slate-950 p-3">
+          <div className="flex justify-center overflow-hidden rounded-xl bg-slate-950 p-1.5 sm:p-3">
             <svg viewBox="0 0 500 228" className="w-full max-w-2xl" role="img" aria-label="অবতল দর্পণে প্রতিবিম্ব গঠনের আলোকরশ্মির নিয়ম">
               {/* Principal Axis */}
               <line x1="22" y1={raysCy} x2="460" y2={raysCy} stroke="#475569" strokeWidth="1.4" strokeDasharray="6 4" />
@@ -657,7 +657,7 @@ export function ConcaveMirrorImageLab({ mode = "image" }: { mode?: LabMode }) {
             ))}
           </div>
 
-          <div className="flex justify-center overflow-hidden rounded-xl bg-slate-950 p-3">
+          <div className="flex justify-center overflow-hidden rounded-xl bg-slate-950 p-1.5 sm:p-3">
             <svg viewBox="0 0 540 242" className="w-full max-w-2xl" role="img" aria-label="অবতল দর্পণে ৬টি অবস্থানে প্রতিবিম্ব গঠন">
               {/* Principal Axis */}
               <line x1="20" y1={imgCy} x2="520" y2={imgCy} stroke="#475569" strokeWidth="1.4" strokeDasharray="6 4" />
@@ -782,7 +782,7 @@ export function ConcaveMirrorImageLab({ mode = "image" }: { mode?: LabMode }) {
               : "সোলার কুকার: সূর্য থেকে আসা সমান্তরাল তাপ ও আলোকরশ্মি দর্পণে প্রতিফলিত হয়ে ঠিক ফোকাস (F) বিন্দুতে জমা হয় — এতে প্রচণ্ড তাপ তৈরি হয়!"}
           </p>
 
-          <div className="flex justify-center overflow-hidden rounded-xl bg-slate-950 p-3">
+          <div className="flex justify-center overflow-hidden rounded-xl bg-slate-950 p-1.5 sm:p-3">
             <svg viewBox="0 0 500 212" className="w-full max-w-2xl" role="img" aria-label="অবতল দর্পণের বাস্তব ব্যবহার">
               {useCase !== "dentist" ? (
                 <>

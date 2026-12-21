@@ -129,7 +129,7 @@ export function PhotonScrollStory() {
       const vh = window.innerHeight;
       const isDesktop = window.innerWidth >= 768;
       // Reading focal line sits around mid-screen on desktop, lower on mobile below sticky stage
-      const focalY = vh * (isDesktop ? 0.46 : 0.62);
+      const focalY = vh * (isDesktop ? 0.46 : 0.68);
 
       let closestIdx = 0;
       let minDist = Infinity;
@@ -348,10 +348,10 @@ export function PhotonScrollStory() {
     <div
       ref={sectionRef}
       data-photon-scroll-story="true"
-      className="my-8 grid gap-6 md:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)] md:items-start md:gap-8"
+      className="my-6 grid gap-4 sm:my-8 md:gap-8 md:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)] md:items-start md:gap-8"
     >
       {/* Left column: scrolling step-by-step text */}
-      <div className="order-2 space-y-4 md:order-1 md:space-y-14 md:py-8">
+      <div className="order-2 space-y-3 md:order-1 md:space-y-14 md:py-8">
         {PHOTON_STEPS.map((step, idx) => {
           const isActive = idx === activeStep;
           const isPassed = idx < activeStep;
@@ -365,7 +365,7 @@ export function PhotonScrollStory() {
               type="button"
               onClick={() => scrollToStep(idx)}
               className={cn(
-                "block w-full cursor-pointer rounded-2xl border border-l-4 px-5 py-5 text-left transition-all duration-300",
+                "block w-full cursor-pointer rounded-2xl border border-l-4 px-4 py-3.5 text-left sm:px-5 sm:py-5 transition-all duration-300",
                 isActive
                   ? "border-accent/40 border-l-accent bg-accent/8 shadow-xs"
                   : isPassed
@@ -419,13 +419,13 @@ export function PhotonScrollStory() {
       </div>
 
       {/* Right column: sticky live animation synced to active step */}
-      <div className="order-1 sticky top-18 z-10 md:order-2 md:top-24">
+      <div className="order-1 story-stage-sticky md:order-2">
         <div
           ref={stageRef}
           className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm dark:border-slate-800 dark:bg-slate-900"
         >
           {/* Stage header */}
-          <div className="flex items-center justify-between gap-2 border-b border-slate-200 px-4 py-3 dark:border-slate-800">
+          <div className="flex items-center justify-between gap-2 border-b border-slate-200 px-3 py-2 sm:px-4 sm:py-3 dark:border-slate-800">
             <div className="min-w-0">
               <div className="text-[11px] font-bold uppercase tracking-wider text-amber-600 dark:text-amber-400">
                 লাইভ স্ক্রল অ্যানিমেশন · {current.badge}
@@ -456,7 +456,7 @@ export function PhotonScrollStory() {
           </div>
 
           {/* Animated SVG stage */}
-          <div className="bg-slate-950 p-3 sm:p-4">
+          <div className="bg-slate-950 p-1.5 sm:p-3 md:p-4">
             <svg
               viewBox="0 0 470 220"
               className="w-full"
@@ -731,7 +731,7 @@ export function PhotonScrollStory() {
           </div>
 
           {/* Caption bar */}
-          <div className="border-t border-slate-200 bg-slate-50 px-4 py-2.5 text-xs font-medium text-slate-700 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300">
+          <div className="hidden border-t border-slate-200 bg-slate-50 px-4 py-2.5 text-xs sm:block font-medium text-slate-700 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300">
             {current.caption}
           </div>
         </div>

@@ -382,7 +382,7 @@ export function LightSpectrumScrollStory() {
   return (
     <div
       data-spectrum-scroll-story="true"
-      className="my-6 grid gap-4 sm:my-8 md:gap-8 md:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)] md:items-start md:gap-8"
+      className="my-6 flex flex-col gap-4 sm:my-8 md:grid md:gap-8 md:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)] md:items-start md:gap-8"
     >
       {/* Left column: scrolling steps */}
       <div className="order-2 space-y-3 md:order-1 md:space-y-12 md:py-6">

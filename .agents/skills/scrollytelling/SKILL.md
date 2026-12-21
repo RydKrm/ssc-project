@@ -32,10 +32,11 @@ Follow the established style and patterns of these existing components:
 
 2. **Create the client component under `src/components/simulations/science/<Name>ScrollStory.tsx`:**
    - Start with `"use client";`, import `gsap` and `useGSAP` (`gsap.registerPlugin(useGSAP);`), and use `cn` / `toBanglaDigits` from `@/lib/utils`.
-   - **Grid layout:**
+   - **Layout container (IMPORTANT — `flex-col` on mobile so `sticky` travels across ALL steps!):**
      ```tsx
-     <div className="my-8 grid gap-6 md:grid-cols-[minmax(0,0.92fr)_minmax(0,1.25fr)] md:items-start md:gap-8">
+     <div className="my-6 flex flex-col gap-4 sm:my-8 md:grid md:grid-cols-[minmax(0,0.92fr)_minmax(0,1.25fr)] md:items-start md:gap-8">
      ```
+     Never use single-column CSS `grid` on mobile for sticky scrollytelling: a sticky grid item cannot leave its own row, whereas inside `flex flex-col` it sticks across the entire step list.
    - **Left column (scrolling step cards):** `order-2 space-y-4 md:order-1 md:space-y-12 md:py-6`.
      - Render each step as a `<button type="button">` card with `border border-l-4` so clicking jumps smoothly to that step (`scrollIntoView({ behavior: "smooth", block: "center" })`).
      - Use `<div>` instead of raw `<h2>`/`<h3>`/`<p>` inside cards so `.article-prose` margins/borders from `globals.css` do not leak in.
@@ -50,7 +51,7 @@ Follow the established style and patterns of these existing components:
        - Optional interactive controls (e.g., sliders, presets, Play/Pause/Replay, speed buttons, or `সবগুলো দেখাও` toggle) when adapting an interactive physics lab.
        - Dark SVG stage (`bg-slate-950 p-1.5 sm:p-3 md:p-4`) with responsive `viewBox="0 0 470 218"` (or `220`) and crisp Bangla labels.
        - Keep secondary caption/note boxes `hidden sm:block` and verbose Play/Pause/Speed bars `hidden sm:flex` so the mobile sticky stage stays compact (~200px tall) and leaves plenty of reading space below.
-     - Note: `.story-stage-sticky` in `src/app/globals.css` sits flush under the `h-14` mobile navbar (`top: 3.5rem`), caps SVG height on portrait phones, switches to `position: static` on short landscape phones, and restores `top: 6rem` sticky on desktop.
+     - Note: `.story-stage-sticky` in `src/app/globals.css` sits flush under the mobile navbar (`top: 3.5rem` on `<640px`, `top: 4rem` on `640px–767px`), caps SVG height on portrait phones, and restores `top: 6rem` sticky on desktop (`>=768px`).
    - **Scroll sync hook:**
      - Attach `scroll` and `resize` listeners throttled via `window.requestAnimationFrame`.
      - Pick the step card whose vertical center is closest to `focalY = window.innerHeight * (isDesktop ? 0.46 : 0.68)` (where `isDesktop = window.innerWidth >= 768`).

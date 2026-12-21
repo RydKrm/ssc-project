@@ -1219,3 +1219,115 @@ export const RegularVsDiffusedScrollStory = dynamic(
     loading: () => <LabSkeleton label="নিয়মিত ও ব্যাপ্ত প্রতিফলন স্ক্রল ল্যাব" />,
   }
 );
+
+export const PhotonMediumSpeedScrollStory = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/PhotonMediumSpeedScrollStory"
+    ).then((mod) => mod.PhotonMediumSpeedScrollStory),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="বায়ু ও পানিতে আলোর ফেজ বেগ অ্যানিমেশন" />,
+  }
+);
+
+export const RefractionBasicsScrollStory = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/RefractionBasicsScrollStory"
+    ).then((mod) => mod.RefractionBasicsScrollStory),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="আলোর প্রতিসরণ অ্যানিমেশন" />,
+  }
+);
+
+export const LawsOfRefractionScrollStory = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/LawsOfRefractionScrollStory"
+    ).then((mod) => mod.LawsOfRefractionScrollStory),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="আলোর প্রতিসরণের সূত্র স্ক্রল ল্যাব" />,
+  }
+);
+
+export const RelativeRefractiveIndexScrollStory = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/RelativeRefractiveIndexScrollStory"
+    ).then((mod) => mod.RelativeRefractiveIndexScrollStory),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="আপেক্ষিক প্রতিসরাঙ্ক অ্যানিমেশন" />,
+  }
+);
+
+export const TotalInternalReflectionScrollStory = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/TotalInternalReflectionScrollStory"
+    ).then((mod) => mod.TotalInternalReflectionScrollStory),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="পূর্ণ অভ্যন্তরীণ প্রতিফলন স্ক্রল ল্যাব" />,
+  }
+);
+
+export const RainbowScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/RainbowScrollStory").then(
+      (mod) => mod.RainbowScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="রংধনু তৈরির স্ক্রল অ্যানিমেশন" />,
+  }
+);
+
+export const MirageScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/MirageScrollStory").then(
+      (mod) => mod.MirageScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="মরীচিকা তৈরির স্ক্রল অ্যানিমেশন" />,
+  }
+);
+
+export const OpticalFiberScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/OpticalFiberScrollStory").then(
+      (mod) => mod.OpticalFiberScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="অপটিক্যাল ফাইবার স্ক্রল অ্যানিমেশন" />,
+  }
+);
+
+export const PeriscopeBinocularScrollStory = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/PeriscopeBinocularScrollStory"
+    ).then((mod) => mod.PeriscopeBinocularScrollStory),
+  {
+    ssr: false,
+    loading: () => (
+      <LabSkeleton label="পেরিস্কোপ ও বাইনোকুলার স্ক্রল অ্যানিমেশন" />
+    ),
+  }
+);
+
+export const PrismScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/PrismScrollStory").then(
+      (mod) => mod.PrismScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="প্রিজম ও বর্ণালি স্ক্রল অ্যানিমেশন" />,
+  }
+);

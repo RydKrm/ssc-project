@@ -582,7 +582,7 @@ export function ConcaveMirrorCasesScrollStory() {
   return (
     <div
       data-concave-cases-story="true"
-      className="my-6 grid gap-4 sm:my-8 md:gap-8 md:grid-cols-[minmax(0,0.92fr)_minmax(0,1.25fr)] md:items-start md:gap-8"
+      className="my-6 flex flex-col gap-4 sm:my-8 md:grid md:gap-8 md:grid-cols-[minmax(0,0.92fr)_minmax(0,1.25fr)] md:items-start md:gap-8"
     >
       {/* Left column: 6 scrolling case cards */}
       <div className="order-2 space-y-3 md:order-1 md:space-y-12 md:py-6">

@@ -1331,3 +1331,187 @@ export const PrismScrollStory = dynamic(
     loading: () => <LabSkeleton label="প্রিজম ও বর্ণালি স্ক্রল অ্যানিমেশন" />,
   }
 );
+
+export const LensMakingScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/LensMakingScrollStory").then(
+      (mod) => mod.LensMakingScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="লেন্স তৈরির স্ক্রল অ্যানিমেশন" />,
+  }
+);
+
+export const LensTermsScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/LensTermsScrollStory").then(
+      (mod) => mod.LensTermsScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="লেন্সের মূল রাশি স্ক্রল অ্যানিমেশন" />,
+  }
+);
+
+export const ConvexLensScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/ConvexLensScrollStory").then(
+      (mod) => mod.ConvexLensScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="উত্তল লেন্স স্ক্রল অ্যানিমেশন" />,
+  }
+);
+
+export const ConcaveLensScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/ConcaveLensScrollStory").then(
+      (mod) => mod.ConcaveLensScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="অবতল লেন্স স্ক্রল অ্যানিমেশন" />,
+  }
+);
+
+export const ConvexLensRaysScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/ConvexLensRaysScrollStory").then(
+      (mod) => mod.ConvexLensRaysScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="উত্তল লেন্সে রশ্মি-নিয়ম অ্যানিমেশন" />,
+  }
+);
+
+export const ConvexLensCasesScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/ConvexLensCasesScrollStory").then(
+      (mod) => mod.ConvexLensCasesScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => (
+      <LabSkeleton label="উত্তল লেন্সে ৬ অবস্থানে প্রতিবিম্ব অ্যানিমেশন" />
+    ),
+  }
+);
+
+export const LensImageTermsScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/LensImageTermsScrollStory").then(
+      (mod) => mod.LensImageTermsScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="প্রতিবিম্বের মূল ধারণা অ্যানিমেশন" />,
+  }
+);
+
+export const ConcaveLensRaysScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/ConcaveLensRaysScrollStory").then(
+      (mod) => mod.ConcaveLensRaysScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="অবতল লেন্সে রশ্মি-নিয়ম অ্যানিমেশন" />,
+  }
+);
+
+export const ConcaveLensCasesScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/ConcaveLensCasesScrollStory").then(
+      (mod) => mod.ConcaveLensCasesScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => (
+      <LabSkeleton label="অবতল লেন্সে প্রতিবিম্ব গঠন অ্যানিমেশন" />
+    ),
+  }
+);
+
+export const WhatIsChargeScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/WhatIsChargeScrollStory").then(
+      (mod) => mod.WhatIsChargeScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="চার্জ কী স্ক্রল অ্যানিমেশন" />,
+  }
+);
+
+export const FrictionStaticElectricityScrollStory = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/FrictionStaticElectricityScrollStory"
+    ).then((mod) => mod.FrictionStaticElectricityScrollStory),
+  {
+    ssr: false,
+    loading: () => (
+      <LabSkeleton label="ঘর্ষণে স্থির বিদ্যুৎ স্ক্রল অ্যানিমেশন" />
+    ),
+  }
+);
+
+export const ElectricInductionScrollStory = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/ElectricInductionScrollStory"
+    ).then((mod) => mod.ElectricInductionScrollStory),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="বৈদ্যুতিক আবেশ স্ক্রল অ্যানিমেশন" />,
+  }
+);
+
+export const ElectroscopeScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/ElectroscopeScrollStory").then(
+      (mod) => mod.ElectroscopeScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => (
+      <LabSkeleton label="তড়িৎবীক্ষণ যন্ত্র স্ক্রল অ্যানিমেশন" />
+    ),
+  }
+);
+
+export const CoulombsLawScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/CoulombsLawScrollStory").then(
+      (mod) => mod.CoulombsLawScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="কুলম্বের সূত্র স্ক্রল ল্যাব" />,
+  }
+);
+
+export const ElectricFieldScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/ElectricFieldScrollStory").then(
+      (mod) => mod.ElectricFieldScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="তড়িৎ ক্ষেত্র ও বলরেখা অ্যানিমেশন" />,
+  }
+);
+
+export const ElectricPotentialScrollStory = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/ElectricPotentialScrollStory"
+    ).then((mod) => mod.ElectricPotentialScrollStory),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="তড়িৎ বিভব স্ক্রল অ্যানিমেশন" />,
+  }
+);

@@ -1515,3 +1515,372 @@ export const ElectricPotentialScrollStory = dynamic(
     loading: () => <LabSkeleton label="তড়িৎ বিভব স্ক্রল অ্যানিমেশন" />,
   }
 );
+
+export const CapacitorNeedScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/CapacitorNeedScrollStory").then(
+      (mod) => mod.CapacitorNeedScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => (
+      <LabSkeleton label="ধারক আমাদের কেন লাগে স্ক্রল অ্যানিমেশন" />
+    ),
+  }
+);
+
+export const CapacitorStructureScrollStory = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/CapacitorStructureScrollStory"
+    ).then((mod) => mod.CapacitorStructureScrollStory),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="ধারকের গঠন স্ক্রল অ্যানিমেশন" />,
+  }
+);
+
+export const CapacitorChargeDischargeScrollStory = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/CapacitorChargeDischargeScrollStory"
+    ).then((mod) => mod.CapacitorChargeDischargeScrollStory),
+  {
+    ssr: false,
+    loading: () => (
+      <LabSkeleton label="ধারকের চার্জিং ও ডিসচার্জিং অ্যানিমেশন" />
+    ),
+  }
+);
+
+export const PhotocopierScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/PhotocopierScrollStory").then(
+      (mod) => mod.PhotocopierScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="ফটোকপি মেশিন স্ক্রল অ্যানিমেশন" />,
+  }
+);
+
+export const VanDeGraaffScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/VanDeGraaffScrollStory").then(
+      (mod) => mod.VanDeGraaffScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => (
+      <LabSkeleton label="ভ্যান ডি গ্রাফ মেশিন স্ক্রল অ্যানিমেশন" />
+    ),
+  }
+);
+
+export const FuelTruckScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/FuelTruckScrollStory").then(
+      (mod) => mod.FuelTruckScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => (
+      <LabSkeleton label="জ্বালানি ট্রাক ও স্থির বিদ্যুৎ বিপদ অ্যানিমেশন" />
+    ),
+  }
+);
+
+export const ElectronicsEsdScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/ElectronicsEsdScrollStory").then(
+      (mod) => mod.ElectronicsEsdScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => (
+      <LabSkeleton label="ইলেকট্রনিকস ও ESD সুরক্ষা অ্যানিমেশন" />
+    ),
+  }
+);
+
+export const LightningRodScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/LightningRodScrollStory").then(
+      (mod) => mod.LightningRodScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => (
+      <LabSkeleton label="বজ্রপাত ও বজ্রনিরোধক অ্যানিমেশন" />
+    ),
+  }
+);
+
+export const ElectrostaticSprayScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/ElectrostaticSprayScrollStory").then(
+      (mod) => mod.ElectrostaticSprayScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => (
+      <LabSkeleton label="স্থির বৈদ্যুতিক রং স্প্রে অ্যানিমেশন" />
+    ),
+  }
+);
+
+export const ElectricCurrentFlowScrollStory = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/ElectricCurrentFlowScrollStory"
+    ).then((mod) => mod.ElectricCurrentFlowScrollStory),
+  {
+    ssr: false,
+    loading: () => (
+      <LabSkeleton label="বিদ্যুৎ প্রবাহ কীভাবে হয় অ্যানিমেশন" />
+    ),
+  }
+);
+
+export const EmfVsPotentialScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/EmfVsPotentialScrollStory").then(
+      (mod) => mod.EmfVsPotentialScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => (
+      <LabSkeleton label="তড়িৎ চালক শক্তি ও বিভব পার্থক্য অ্যানিমেশন" />
+    ),
+  }
+);
+
+export const CurrentDirectionScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/CurrentDirectionScrollStory").then(
+      (mod) => mod.CurrentDirectionScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => (
+      <LabSkeleton label="বিদ্যুৎ প্রবাহের দিক অ্যানিমেশন" />
+    ),
+  }
+);
+
+export const ResistanceAtomicScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/ResistanceAtomicScrollStory").then(
+      (mod) => mod.ResistanceAtomicScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => (
+      <LabSkeleton label="আণবিক গঠন থেকে রোধ অ্যানিমেশন" />
+    ),
+  }
+);
+
+export const ConductanceFlowScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/ConductanceFlowScrollStory").then(
+      (mod) => mod.ConductanceFlowScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => (
+      <LabSkeleton label="পরিবাহিতা ও বিদ্যুৎ প্রবাহ লাইভ ল্যাব" />
+    ),
+  }
+);
+
+export const OhmsLawScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/OhmsLawScrollStory").then(
+      (mod) => mod.OhmsLawScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="ওহমের সূত্র লাইভ ল্যাব" />,
+  }
+);
+
+export const CircuitBasicsScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/CircuitBasicsScrollStory").then(
+      (mod) => mod.CircuitBasicsScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="বৈদ্যুতিক বর্তনীর মূল ধারণা অ্যানিমেশন" />,
+  }
+);
+
+export const SeriesCircuitScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/SeriesCircuitScrollStory").then(
+      (mod) => mod.SeriesCircuitScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="শ্রেণি বর্তনী লাইভ ল্যাব" />,
+  }
+);
+
+export const ParallelCircuitScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/ParallelCircuitScrollStory").then(
+      (mod) => mod.ParallelCircuitScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="সমান্তরাল বর্তনী লাইভ ল্যাব" />,
+  }
+);
+
+export const CircuitAnalysisStepsScrollStory = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/CircuitAnalysisStepsScrollStory"
+    ).then((mod) => mod.CircuitAnalysisStepsScrollStory),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="ধাপে ধাপে সার্কিট বিশ্লেষণ অ্যানিমেশন" />,
+  }
+);
+
+export const VoltageCurrentDividerScrollStory = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/VoltageCurrentDividerScrollStory"
+    ).then((mod) => mod.VoltageCurrentDividerScrollStory),
+  {
+    ssr: false,
+    loading: () => (
+      <LabSkeleton label="ভোল্টেজ ও কারেন্ট ডিভাইডার লাইভ তুলনা" />
+    ),
+  }
+);
+
+export const PowerTransmissionLossScrollStory = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/PowerTransmissionLossScrollStory"
+    ).then((mod) => mod.PowerTransmissionLossScrollStory),
+  {
+    ssr: false,
+    loading: () => (
+      <LabSkeleton label="বিদ্যুৎ সরবরাহ ও সিস্টেম লস অ্যানিমেশন" />
+    ),
+  }
+);
+
+export const LoadSheddingScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/LoadSheddingScrollStory").then(
+      (mod) => mod.LoadSheddingScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="লোডশেডিং ও গ্রিড ভারসাম্য লাইভ ল্যাব" />,
+  }
+);
+
+export const FuseBreakerAnimation = dynamic(
+  () =>
+    import("@/components/simulations/science/FuseBreakerAnimation").then(
+      (mod) => mod.FuseBreakerAnimation
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="ফিউজ ও সার্কিট ব্রেকার অ্যানিমেশন" />,
+  }
+);
+
+export const CorrectWiringAnimation = dynamic(
+  () =>
+    import("@/components/simulations/science/CorrectWiringAnimation").then(
+      (mod) => mod.CorrectWiringAnimation
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="সঠিক তার সংযোগ অ্যানিমেশন" />,
+  }
+);
+
+export const EarthingSafetyAnimation = dynamic(
+  () =>
+    import("@/components/simulations/science/EarthingSafetyAnimation").then(
+      (mod) => mod.EarthingSafetyAnimation
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="গ্রাউন্ড ও আর্থিং সুরক্ষা অ্যানিমেশন" />,
+  }
+);
+
+export const FuseBreakerScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/FuseBreakerScrollStory").then(
+      (mod) => mod.FuseBreakerScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="ফিউজ ও সার্কিট ব্রেকার স্ক্রল অ্যানিমেশন" />,
+  }
+);
+
+export const CorrectWiringScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/CorrectWiringScrollStory").then(
+      (mod) => mod.CorrectWiringScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="সঠিক তার সংযোগ স্ক্রল অ্যানিমেশন" />,
+  }
+);
+
+export const EarthingSafetyScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/EarthingSafetyScrollStory").then(
+      (mod) => mod.EarthingSafetyScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="গ্রাউন্ড ও আর্থিং স্ক্রল অ্যানিমেশন" />,
+  }
+);
+
+export const CapacitorBasicsScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/CapacitorBasicsScrollStory").then(
+      (mod) => mod.CapacitorBasicsScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="ধারক ও ধারকত্ব স্ক্রল ল্যাব" />,
+  }
+);
+
+export const CapacitorEnergyScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/CapacitorEnergyScrollStory").then(
+      (mod) => mod.CapacitorEnergyScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="ধারকে সঞ্চিত শক্তি স্ক্রল ল্যাব" />,
+  }
+);
+
+export const CapacitorCombinationScrollStory = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/CapacitorCombinationScrollStory"
+    ).then((mod) => mod.CapacitorCombinationScrollStory),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="ধারকের সমবায় স্ক্রল ল্যাব" />,
+  }
+);

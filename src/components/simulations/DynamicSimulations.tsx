@@ -2246,3 +2246,831 @@ export const CapacitorCombinationScrollStory = dynamic(
     loading: () => <LabSkeleton label="ধারকের সমবায় স্ক্রল ল্যাব" />,
   }
 );
+
+export const SolidStructureAnimation = dynamic(
+  () =>
+    import("@/components/simulations/science/SolidStructureAnimation").then(
+      (mod) => mod.SolidStructureAnimation
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="কঠিন পদার্থের গঠন অ্যানিমেশন" />,
+  }
+);
+
+export const LiquidStructureAnimation = dynamic(
+  () =>
+    import("@/components/simulations/science/LiquidStructureAnimation").then(
+      (mod) => mod.LiquidStructureAnimation
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="তরল পদার্থের গঠন অ্যানিমেশন" />,
+  }
+);
+
+export const GasStructureAnimation = dynamic(
+  () =>
+    import("@/components/simulations/science/GasStructureAnimation").then(
+      (mod) => mod.GasStructureAnimation
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="বায়বীয় পদার্থের গঠন অ্যানিমেশন" />,
+  }
+);
+
+export const KineticTheoryAnimation = dynamic(
+  () =>
+    import("@/components/simulations/science/KineticTheoryAnimation").then(
+      (mod) => mod.KineticTheoryAnimation
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="কণার গতিতত্ত্ব অ্যানিমেশন" />,
+  }
+);
+
+export const IntermolecularForceVsKineticAnimation = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/IntermolecularForceVsKineticAnimation"
+    ).then((mod) => mod.IntermolecularForceVsKineticAnimation),
+  {
+    ssr: false,
+    loading: () => (
+      <LabSkeleton label="আকর্ষণ বল ও গতিশক্তির তুলনা অ্যানিমেশন" />
+    ),
+  }
+);
+
+export const IntermolecularForceVsKineticScrollStory = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/IntermolecularForceVsKineticScrollStory"
+    ).then((mod) => mod.IntermolecularForceVsKineticScrollStory),
+  {
+    ssr: false,
+    loading: () => (
+      <LabSkeleton label="আকর্ষণ বল ও গতিশক্তির স্ক্রল অ্যানিমেশন" />
+    ),
+  }
+);
+
+export const MatterZoom3DLab = dynamic(
+  () =>
+    import("@/components/simulations/science/MatterZoom3DLab").then(
+      (mod) => mod.MatterZoom3DLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="৩ডি পদার্থ জুম অ্যানিমেশন" />,
+  }
+);
+
+export const CandleBurningAnimation = dynamic(
+  () =>
+    import("@/components/simulations/science/CandleBurningAnimation").then(
+      (mod) => mod.CandleBurningAnimation
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="মোমবাতি প্রজ্বলন অ্যানিমেশন" />,
+  }
+);
+
+export const DiffusionVsEffusionAnimation = dynamic(
+  () =>
+    import("@/components/simulations/science/DiffusionVsEffusionAnimation").then(
+      (mod) => mod.DiffusionVsEffusionAnimation
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="ব্যাপন বনাম নিঃসরণ অ্যানিমেশন" />,
+  }
+);
+
+export const DiffusionScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/DiffusionScrollStory").then(
+      (mod) => mod.DiffusionScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="ব্যাপন স্ক্রল অ্যানিমেশন" />,
+  }
+);
+
+export const EffusionScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/EffusionScrollStory").then(
+      (mod) => mod.EffusionScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="নিঃসরণ স্ক্রল অ্যানিমেশন" />,
+  }
+);
+
+export const MeltingBoilingCurveAnimation = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/MeltingBoilingCurveAnimation"
+    ).then((mod) => mod.MeltingBoilingCurveAnimation),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="তাপ প্রদানের লেখচিত্র অ্যানিমেশন" />,
+  }
+);
+
+export const DistillationScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/DistillationScrollStory").then(
+      (mod) => mod.DistillationScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="পাতন স্ক্রল অ্যানিমেশন" />,
+  }
+);
+
+export const SublimationScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/SublimationScrollStory").then(
+      (mod) => mod.SublimationScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="ঊর্ধ্বপাতন স্ক্রল অ্যানিমেশন" />,
+  }
+);
+
+export const AtomVsMoleculeAnimation = dynamic(
+  () =>
+    import("@/components/simulations/science/AtomVsMoleculeAnimation").then(
+      (mod) => mod.AtomVsMoleculeAnimation
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="পরমাণু ও অণুর পার্থক্য অ্যানিমেশন" />,
+  }
+);
+
+export const ElementZoom3DLab = dynamic(
+  () =>
+    import("@/components/simulations/science/ElementZoom3DLab").then(
+      (mod) => mod.ElementZoom3DLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="মৌলিক পদার্থের ৩ডি জুম অ্যানিমেশন" />,
+  }
+);
+
+export const CompoundZoom3DLab = dynamic(
+  () =>
+    import("@/components/simulations/science/CompoundZoom3DLab").then(
+      (mod) => mod.CompoundZoom3DLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="যৌগিক পদার্থের ৩ডি জুম অ্যানিমেশন" />,
+  }
+);
+
+export const SymbolAndFormulaBuilderAnimation = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/SymbolAndFormulaBuilderAnimation"
+    ).then((mod) => mod.SymbolAndFormulaBuilderAnimation),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="প্রতীক ও সংকেত তৈরির ল্যাব" />,
+  }
+);
+
+export const AtomParticlesLocationAnimation = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/AtomParticlesLocationAnimation"
+    ).then((mod) => mod.AtomParticlesLocationAnimation),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="পরমাণুর সাংগঠনিক কণা অ্যানিমেশন" />,
+  }
+);
+
+export const AtomParticlesLocation3DLab = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/AtomParticlesLocation3DLab"
+    ).then((mod) => mod.AtomParticlesLocation3DLab),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="৩ডি পরমাণুর কণা ও অবস্থান ল্যাব" />,
+  }
+);
+
+export const RutherfordGoldFoilAnimation = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/RutherfordGoldFoilAnimation"
+    ).then((mod) => mod.RutherfordGoldFoilAnimation),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="আলফা-কণা বিচ্ছুরণ পরীক্ষা অ্যানিমেশন" />,
+  }
+);
+
+export const RutherfordModel3DLab = dynamic(
+  () =>
+    import("@/components/simulations/science/RutherfordModel3DLab").then(
+      (mod) => mod.RutherfordModel3DLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="রাদারফোর্ডের ৩ডি সৌর মডেল" />,
+  }
+);
+
+export const RutherfordLimitationAnimation = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/RutherfordLimitationAnimation"
+    ).then((mod) => mod.RutherfordLimitationAnimation),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="রাদারফোর্ড মডেলের সীমাবদ্ধতা অ্যানিমেশন" />,
+  }
+);
+
+export const RutherfordPostulateAAnimation = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/RutherfordPostulateAAnimation"
+    ).then((mod) => mod.RutherfordPostulateAAnimation),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="রাদারফোর্ড স্বীকার্য (a) অ্যানিমেশন" />,
+  }
+);
+
+export const RutherfordPostulateBAnimation = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/RutherfordPostulateBAnimation"
+    ).then((mod) => mod.RutherfordPostulateBAnimation),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="রাদারফোর্ড স্বীকার্য (b) অ্যানিমেশন" />,
+  }
+);
+
+export const RutherfordPostulateCAnimation = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/RutherfordPostulateCAnimation"
+    ).then((mod) => mod.RutherfordPostulateCAnimation),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="রাদারফোর্ড স্বীকার্য (c) অ্যানিমেশন" />,
+  }
+);
+
+export const RutherfordPostulateDAnimation = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/RutherfordPostulateDAnimation"
+    ).then((mod) => mod.RutherfordPostulateDAnimation),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="রাদারফোর্ড স্বীকার্য (d) অ্যানিমেশন" />,
+  }
+);
+
+export const BohrPostulatesEnergyLevelsAnimation = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/BohrPostulatesEnergyLevelsAnimation"
+    ).then((mod) => mod.BohrPostulatesEnergyLevelsAnimation),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="বোর শক্তিস্তর অ্যানিমেশন" />,
+  }
+);
+
+export const BohrElectronJumpAnimation = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/BohrElectronJumpAnimation"
+    ).then((mod) => mod.BohrElectronJumpAnimation),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="ইলেকট্রনের শক্তি শোষণ ও বিকিরণ" />,
+  }
+);
+
+export const ElectronConfigBuilderAnimation = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/ElectronConfigBuilderAnimation"
+    ).then((mod) => mod.ElectronConfigBuilderAnimation),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="ইলেকট্রন বিন্যাস অ্যানিমেশন" />,
+  }
+);
+
+export const AufbauDiagonalDiagramAnimation = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/AufbauDiagonalDiagramAnimation"
+    ).then((mod) => mod.AufbauDiagonalDiagramAnimation),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="আউফবাউ ডায়াগ্রাম অ্যানিমেশন" />,
+  }
+);
+
+export const ElectronConfigExceptionAnimation = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/ElectronConfigExceptionAnimation"
+    ).then((mod) => mod.ElectronConfigExceptionAnimation),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="ব্যতিক্রমী ইলেকট্রন বিন্যাস অ্যানিমেশন" />,
+  }
+);
+
+export const AufbauAtomFillerAnimation = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/AufbauAtomFillerAnimation"
+    ).then((mod) => mod.AufbauAtomFillerAnimation),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="ইলেকট্রন ভর্তির আউফবাউ অ্যানিমেশন" />,
+  }
+);
+
+export const PauliExclusionAnimation = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/PauliExclusionAnimation"
+    ).then((mod) => mod.PauliExclusionAnimation),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="পাউলির বর্জন নীতি অ্যানিমেশন" />,
+  }
+);
+
+export const HydrogenSevenIsotopesAnimation = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/HydrogenSevenIsotopesAnimation"
+    ).then((mod) => mod.HydrogenSevenIsotopesAnimation),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="হাইড্রোজেনের ৭টি আইসোটোপ অ্যানিমেশন" />,
+  }
+);
+
+export const IsotopeIsobarIsotoneAnimation = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/IsotopeIsobarIsotoneAnimation"
+    ).then((mod) => mod.IsotopeIsobarIsotoneAnimation),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="আইসোটোপ, আইসোবার ও আইসোটোন তুলনা" />,
+  }
+);
+
+export const PeriodicTableHistoryAnimation = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/PeriodicTableHistoryAnimation"
+    ).then((mod) => mod.PeriodicTableHistoryAnimation),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="পর্যায় সারণির ইতিহাস টাইমলাইন" />,
+  }
+);
+
+export const ModernPeriodicTableLab = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/ModernPeriodicTableLab"
+    ).then((mod) => mod.ModernPeriodicTableLab),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="আধুনিক পর্যায় সারণি (১১৮টি মৌল)" />,
+  }
+);
+
+export const PeriodicTableCharacteristicsLab = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/PeriodicTableCharacteristicsLab"
+    ).then((mod) => mod.PeriodicTableCharacteristicsLab),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="পর্যায় সারণির বৈশিষ্ট্য এক্সপ্লোরার" />,
+  }
+);
+
+export const PeriodicTableSlice = dynamic(
+  () =>
+    import("@/components/simulations/science/PeriodicTableSlice").then(
+      (mod) => mod.PeriodicTableSlice
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="পর্যায় সারণির সংশ্লিষ্ট অংশ" />,
+  }
+);
+
+export const ElectronConfigPositionFinderLab = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/ElectronConfigPositionFinderLab"
+    ).then((mod) => mod.ElectronConfigPositionFinderLab),
+  {
+    ssr: false,
+    loading: () => (
+      <LabSkeleton label="ইলেকট্রন বিন্যাস থেকে মৌলের অবস্থান নির্ণয়" />
+    ),
+  }
+);
+
+export const MetallicPropertyAnimation = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/PeriodicPropertyAnimations"
+    ).then((mod) => mod.MetallicPropertyAnimation),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="ধাতব ধর্ম অ্যানিমেশন" />,
+  }
+);
+
+export const NonMetallicPropertyAnimation = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/PeriodicPropertyAnimations"
+    ).then((mod) => mod.NonMetallicPropertyAnimation),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="অধাতব ধর্ম অ্যানিমেশন" />,
+  }
+);
+
+export const AtomicRadiusAnimation = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/PeriodicPropertyAnimations"
+    ).then((mod) => mod.AtomicRadiusAnimation),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="পারমাণবিক ব্যাসার্ধ অ্যানিমেশন" />,
+  }
+);
+
+export const IonizationEnergyAnimation = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/PeriodicPropertyAnimations"
+    ).then((mod) => mod.IonizationEnergyAnimation),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="আয়নিকরণ শক্তি অ্যানিমেশন" />,
+  }
+);
+
+export const ElectronAffinityAnimation = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/PeriodicPropertyAnimations"
+    ).then((mod) => mod.ElectronAffinityAnimation),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="ইলেকট্রন আসক্তি অ্যানিমেশন" />,
+  }
+);
+
+export const ElectronegativityAnimation = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/PeriodicPropertyAnimations"
+    ).then((mod) => mod.ElectronegativityAnimation),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="তড়িৎ ঋণাত্মকতা অ্যানিমেশন" />,
+  }
+);
+
+export const SpecialGroupNamesLab = dynamic(
+  () =>
+    import("@/components/simulations/science/SpecialGroupNamesLab").then(
+      (mod) => mod.SpecialGroupNamesLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="বিভিন্ন গ্রুপের বিশেষ নাম এক্সপ্লোরার" />,
+  }
+);
+
+export const SameGroupSamePropertiesAnimation = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/SameGroupSamePropertiesAnimation"
+    ).then((mod) => mod.SameGroupSamePropertiesAnimation),
+  {
+    ssr: false,
+    loading: () => (
+      <LabSkeleton label="একই গ্রুপের মৌলগুলোর একই রাসায়নিক ধর্ম অ্যানিমেশন" />
+    ),
+  }
+);
+
+export const ChemicalBondFormationAnimation = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/ChemicalBondFormationAnimation"
+    ).then((mod) => mod.ChemicalBondFormationAnimation),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="রাসায়নিক বন্ধন গঠন অ্যানিমেশন" />,
+  }
+);
+
+export const ValenceVsValencyLab = dynamic(
+  () =>
+    import("@/components/simulations/science/ValenceVsValencyLab").then(
+      (mod) => mod.ValenceVsValencyLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="যোজ্যতা ইলেকট্রন বনাম যোজনী ল্যাব" />,
+  }
+);
+
+export const ChemicalFormulaCrissCrossLab = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/ChemicalFormulaCrissCrossLab"
+    ).then((mod) => mod.ChemicalFormulaCrissCrossLab),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="ক্রিস-ক্রস রাসায়নিক সংকেত নির্মাতা" />,
+  }
+);
+
+export const MolecularVsStructuralFormulaLab = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/MolecularVsStructuralFormulaLab"
+    ).then((mod) => mod.MolecularVsStructuralFormulaLab),
+  {
+    ssr: false,
+    loading: () => (
+      <LabSkeleton label="আণবিক সংকেত বনাম গাঠনিক সংকেত অ্যানিমেশন" />
+    ),
+  }
+);
+
+export const CationFormationAnimation = dynamic(
+  () =>
+    import("@/components/simulations/science/CationAndAnionAnimations").then(
+      (mod) => mod.CationFormationAnimation
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="ক্যাটায়ন (+) গঠন অ্যানিমেশন" />,
+  }
+);
+
+export const AnionFormationAnimation = dynamic(
+  () =>
+    import("@/components/simulations/science/CationAndAnionAnimations").then(
+      (mod) => mod.AnionFormationAnimation
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="অ্যানায়ন (−) গঠন অ্যানিমেশন" />,
+  }
+);
+
+export const IonicBondBeforeAfterLab = dynamic(
+  () =>
+    import("@/components/simulations/science/IonicBondBeforeAfterLab").then(
+      (mod) => mod.IonicBondBeforeAfterLab
+    ),
+  {
+    ssr: false,
+    loading: () => (
+      <LabSkeleton label="আয়নিক বন্ধন আগের ও পরের অবস্থা অ্যানিমেশন" />
+    ),
+  }
+);
+
+export const IonicBondScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/IonicBondScrollStory").then(
+      (mod) => mod.IonicBondScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="আয়নিক বন্ধন স্ক্রল অ্যানিমেশন" />,
+  }
+);
+
+export const CovalentBondBeforeAfterLab = dynamic(
+  () =>
+    import("@/components/simulations/science/CovalentBondBeforeAfterLab").then(
+      (mod) => mod.CovalentBondBeforeAfterLab
+    ),
+  {
+    ssr: false,
+    loading: () => (
+      <LabSkeleton label="সমযোজী বন্ধন আগের ও পরের অবস্থা অ্যানিমেশন" />
+    ),
+  }
+);
+
+export const CovalentBondScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/CovalentBondScrollStory").then(
+      (mod) => mod.CovalentBondScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="সমযোজী বন্ধন স্ক্রল অ্যানিমেশন" />,
+  }
+);
+
+export const IonicCrystalBrittlenessAnimation = dynamic(
+  () =>
+    import("@/components/simulations/science/IonicPropertiesAnimations").then(
+      (mod) => mod.IonicCrystalBrittlenessAnimation
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="আয়নিক স্ফটিকের ভঙ্গুরতা অ্যানিমেশন" />,
+  }
+);
+
+export const IonicMeltingPointAnimation = dynamic(
+  () =>
+    import("@/components/simulations/science/IonicPropertiesAnimations").then(
+      (mod) => mod.IonicMeltingPointAnimation
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="উচ্চ গলনাঙ্ক তুলনা অ্যানিমেশন" />,
+  }
+);
+
+export const IonicSolubilityInWaterAnimation = dynamic(
+  () =>
+    import("@/components/simulations/science/IonicPropertiesAnimations").then(
+      (mod) => mod.IonicSolubilityInWaterAnimation
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="পানিতে দ্রবণীয়তা অ্যানিমেশন" />,
+  }
+);
+
+export const IonicConductivityAnimation = dynamic(
+  () =>
+    import("@/components/simulations/science/IonicPropertiesAnimations").then(
+      (mod) => mod.IonicConductivityAnimation
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="বিদ্যুৎ পরিবাহিতা পরীক্ষা অ্যানিমেশন" />,
+  }
+);
+
+export const CovalentMeltingPointAnimation = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/CovalentPropertiesAnimations"
+    ).then((mod) => mod.CovalentMeltingPointAnimation),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="সমযোজী গলনাঙ্ক অ্যানিমেশন" />,
+  }
+);
+
+export const CovalentConductivityAnimation = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/CovalentPropertiesAnimations"
+    ).then((mod) => mod.CovalentConductivityAnimation),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="সমযোজী বিদ্যুৎ পরিবাহিতা অ্যানিমেশন" />,
+  }
+);
+
+export const CovalentSolubilityAnimation = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/CovalentPropertiesAnimations"
+    ).then((mod) => mod.CovalentSolubilityAnimation),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="সমযোজী দ্রবণীয়তা অ্যানিমেশন" />,
+  }
+);
+
+export const DiamondVsGraphiteAnimation = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/CovalentPropertiesAnimations"
+    ).then((mod) => mod.DiamondVsGraphiteAnimation),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="হীরক বনাম গ্রাফাইট অ্যানিমেশন" />,
+  }
+);
+
+export const MetallicPropertiesLab = dynamic(
+  () =>
+    import("@/components/simulations/science/MetallicPropertiesLab").then(
+      (mod) => mod.MetallicPropertiesLab
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="ধাতব বন্ধন ও বৈশিষ্ট্য ল্যাব" />,
+  }
+);
+
+export const MetallicBondScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/MetallicBondScrollStory").then(
+      (mod) => mod.MetallicBondScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="ধাতব বন্ধন স্ক্রল অ্যানিমেশন" />,
+  }
+);
+
+export const MetalElectricalConductivityAnimation = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/MetallicDetailedPropertiesAnimations"
+    ).then((mod) => mod.MetalElectricalConductivityAnimation),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="ধাতুর বিদ্যুৎ পরিবাহিতা অ্যানিমেশন" />,
+  }
+);
+
+export const MetalHeatConductivityAnimation = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/MetallicDetailedPropertiesAnimations"
+    ).then((mod) => mod.MetalHeatConductivityAnimation),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="ধাতুর তাপ পরিবাহিতা অ্যানিমেশন" />,
+  }
+);
+
+export const MetalMalleabilityAnimation = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/MetallicDetailedPropertiesAnimations"
+    ).then((mod) => mod.MetalMalleabilityAnimation),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="ধাতুর নমনীয়তা অ্যানিমেশন" />,
+  }
+);
+
+export const MetalLustreAnimation = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/MetallicDetailedPropertiesAnimations"
+    ).then((mod) => mod.MetalLustreAnimation),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="ধাতব ঔজ্জ্বল্য অ্যানিমেশন" />,
+  }
+);
+
+export const MetalMeltingPointAnimation = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/MetallicDetailedPropertiesAnimations"
+    ).then((mod) => mod.MetalMeltingPointAnimation),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="ধাতুর গলনাঙ্ক তুলনা অ্যানিমেশন" />,
+  }
+);

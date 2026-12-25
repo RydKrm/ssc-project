@@ -338,7 +338,7 @@
   top: 3.5rem;
   z-index: 20;
   width: 100%;
-  background-color: color-mix(in srgb, var(--bg) 97%, transparent);
+  background-color: color-mix(in srgb, var(--surface) 97%, transparent);
   backdrop-filter: blur(8px);
   padding: 0.35rem 0 0.5rem;
 }

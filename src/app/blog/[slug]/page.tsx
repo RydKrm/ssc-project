@@ -5,7 +5,6 @@ import { Suspense } from "react";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { ArticleHeader } from "@/components/blog/ArticleHeader";
 import { ReadingProgress } from "@/components/blog/ReadingProgress";
-import { TrackSyllabus } from "@/components/blog/TrackSyllabus";
 import { siteConfig } from "@/config/site";
 import { renderPostMDX } from "@/lib/mdx";
 import { getAllPosts, getPostBySlug, getTrackContext } from "@/lib/posts";
@@ -66,38 +65,36 @@ async function PostContent({
 
   const content = await renderPostMDX(post.content);
   const trackContext = getTrackContext(post);
-  const { prevPost, nextPost, track } = trackContext;
+  const { prevPost, nextPost } = trackContext;
 
   return (
     <>
       <ReadingProgress />
-      <div className="mx-auto max-w-5xl px-3.5 py-7 sm:px-6 sm:py-14">
-        <ArticleHeader post={post} trackContext={trackContext} />
+      <div className="min-w-0">
+        <div className="rounded-3xl border border-border/80 bg-surface px-4 py-6 shadow-xs sm:px-8 sm:py-10 lg:px-10">
+          <ArticleHeader post={post} trackContext={trackContext} />
 
-        {track && track.posts.length > 1 ? (
-          <TrackSyllabus track={track} currentSlug={post.slug} />
-        ) : null}
-
-        <article className="article-prose min-w-0">{content}</article>
+          <article className="article-prose min-w-0">{content}</article>
+        </div>
 
         {(prevPost || nextPost) && (
           <nav
             aria-label="ধারাবাহিক পাঠ নেভিগেশন"
-            className="mt-12 grid gap-3 border-t border-border pt-7 sm:mt-16 sm:grid-cols-2 sm:gap-4 sm:pt-8"
+            className="mt-6 grid gap-3 sm:mt-8 sm:grid-cols-2 sm:gap-4"
           >
             {prevPost ? (
               <Link
                 href={`/blog/${prevPost.slug}`}
-                className="group rounded-2xl border border-border bg-surface p-3.5 transition-colors hover:border-border-strong sm:p-4"
+                className="group rounded-2xl border border-border bg-surface p-4 transition-all hover:-translate-y-0.5 hover:border-border-strong hover:shadow-xs sm:p-5"
               >
-                <span className="inline-flex items-center gap-1 text-xs text-subtle">
-                  <ArrowLeft className="h-3 w-3 shrink-0" aria-hidden="true" />
+                <span className="inline-flex items-center gap-1.5 text-xs text-subtle">
+                  <ArrowLeft className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
                   <span className="truncate">
                     আগের পাঠ
                     {prevPost.trackTitle ? ` · ${prevPost.trackTitle}` : ""}
                   </span>
                 </span>
-                <p className="mt-1 text-sm font-medium text-foreground group-hover:text-accent sm:text-base">
+                <p className="mt-1.5 text-sm font-semibold leading-snug text-foreground transition-colors group-hover:text-accent sm:text-[15px]">
                   {prevPost.title}
                 </p>
               </Link>
@@ -108,16 +105,16 @@ async function PostContent({
             {nextPost ? (
               <Link
                 href={`/blog/${nextPost.slug}`}
-                className="group rounded-2xl border border-border bg-surface p-3.5 text-left transition-colors hover:border-border-strong sm:p-4 sm:text-right"
+                className="group rounded-2xl border border-border bg-surface p-4 text-left transition-all hover:-translate-y-0.5 hover:border-border-strong hover:shadow-xs sm:p-5 sm:text-right"
               >
-                <span className="inline-flex items-center gap-1 text-xs text-subtle sm:justify-end">
+                <span className="inline-flex items-center gap-1.5 text-xs text-subtle sm:justify-end">
                   <span className="truncate">
                     পরবর্তী পাঠ
                     {nextPost.trackTitle ? ` · ${nextPost.trackTitle}` : ""}
                   </span>
-                  <ArrowRight className="h-3 w-3 shrink-0" aria-hidden="true" />
+                  <ArrowRight className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
                 </span>
-                <p className="mt-1 text-sm font-medium text-foreground group-hover:text-accent sm:text-base">
+                <p className="mt-1.5 text-sm font-semibold leading-snug text-foreground transition-colors group-hover:text-accent sm:text-[15px]">
                   {nextPost.title}
                 </p>
               </Link>
@@ -135,7 +132,7 @@ export default function BlogPostPage(props: PageProps<"/blog/[slug]">) {
   return (
     <Suspense
       fallback={
-        <div className="mx-auto max-w-5xl px-4 py-14 text-xs text-muted sm:px-6">
+        <div className="rounded-3xl border border-border/80 bg-surface px-4 py-12 text-xs text-muted sm:px-8">
           পাঠ ও সিমুলেশন লোড হচ্ছে...
         </div>
       }

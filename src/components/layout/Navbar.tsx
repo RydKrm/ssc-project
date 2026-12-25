@@ -12,9 +12,17 @@ export function Navbar() {
   const pathname = usePathname();
   const [menuOpen, setMenuOpen] = useState(false);
 
+  const isBlogRoute = pathname.startsWith("/blog");
+  const containerClass = isBlogRoute ? "max-w-[1400px]" : "max-w-5xl";
+
   return (
     <header className="sticky top-0 z-40 border-b border-border/80 bg-background/90 backdrop-blur-md">
-      <div className="mx-auto flex h-14 max-w-5xl items-center justify-between gap-2 px-3.5 sm:h-16 sm:px-6">
+      <div
+        className={cn(
+          "mx-auto flex h-14 items-center justify-between gap-2 px-3.5 transition-[max-width] duration-200 sm:h-16 sm:px-6",
+          containerClass
+        )}
+      >
         <Link
           href="/"
           onClick={() => setMenuOpen(false)}

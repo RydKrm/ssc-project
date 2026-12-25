@@ -2078,6 +2078,142 @@ export const GeneratorDesignWhyScrollStory = dynamic(
   }
 );
 
+export const NucleusStabilityScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/NucleusStabilityScrollStory").then(
+      (mod) => mod.NucleusStabilityScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => (
+      <LabSkeleton label="নিউক্লিয়াসের স্থায়িত্ব ও তেজস্ক্রিয়তা অ্যানিমেশন" />
+    ),
+  }
+);
+
+export const AlphaBetaGammaScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/AlphaBetaGammaScrollStory").then(
+      (mod) => mod.AlphaBetaGammaScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="আলফা, বিটা ও গামা রশ্মি অ্যানিমেশন" />,
+  }
+);
+
+export const HalfLifeDecayScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/HalfLifeDecayScrollStory").then(
+      (mod) => mod.HalfLifeDecayScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="অর্ধায়ু ও সূচকীয় ক্ষয় লাইভ ল্যাব" />,
+  }
+);
+
+export const VacuumTubeScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/VacuumTubeScrollStory").then(
+      (mod) => mod.VacuumTubeScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="ভ্যাকুয়াম টিউব অ্যানিমেশন" />,
+  }
+);
+
+export const TransistorScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/TransistorScrollStory").then(
+      (mod) => mod.TransistorScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="ট্রানজিস্টর অ্যানিমেশন" />,
+  }
+);
+
+export const IntegratedCircuitScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/IntegratedCircuitScrollStory").then(
+      (mod) => mod.IntegratedCircuitScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="ইন্টিগ্রেটেড সার্কিট (IC) অ্যানিমেশন" />,
+  }
+);
+
+export const SemiconductorBasicsScrollStory = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/SemiconductorBasicsScrollStory"
+    ).then((mod) => mod.SemiconductorBasicsScrollStory),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="সেমিকন্ডাক্টরের মূল ধারণা অ্যানিমেশন" />,
+  }
+);
+
+export const SiliconWaferMakingScrollStory = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/SiliconWaferMakingScrollStory"
+    ).then((mod) => mod.SiliconWaferMakingScrollStory),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="সিলিকন ওয়েফার তৈরি অ্যানিমেশন" />,
+  }
+);
+
+export const DopingNPTypeScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/DopingNPTypeScrollStory").then(
+      (mod) => mod.DopingNPTypeScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="ডোপিং, n-টাইপ ও p-টাইপ অ্যানিমেশন" />,
+  }
+);
+
+export const NTypeMakingScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/NTypeMakingScrollStory").then(
+      (mod) => mod.NTypeMakingScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="n-টাইপ সেমিকন্ডাক্টর তৈরি অ্যানিমেশন" />,
+  }
+);
+
+export const PTypeMakingScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/PTypeMakingScrollStory").then(
+      (mod) => mod.PTypeMakingScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="p-টাইপ সেমিকন্ডাক্টর তৈরি অ্যানিমেশন" />,
+  }
+);
+
+export const IndustrialDopingMethodsScrollStory = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/IndustrialDopingMethodsScrollStory"
+    ).then((mod) => mod.IndustrialDopingMethodsScrollStory),
+  {
+    ssr: false,
+    loading: () => (
+      <LabSkeleton label="কারখানায় ডোপিংয়ের পদ্ধতি অ্যানিমেশন" />
+    ),
+  }
+);
+
 export const CapacitorBasicsScrollStory = dynamic(
   () =>
     import("@/components/simulations/science/CapacitorBasicsScrollStory").then(

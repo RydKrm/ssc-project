@@ -61,7 +61,7 @@ export function BlogExplorer({
   return (
     <div>
       {/* Search + Level + Category filter controls */}
-      <div className="mt-6 flex flex-col gap-4">
+      <div className="mt-6 flex flex-col gap-3 rounded-2xl border border-border/80 bg-surface-muted/40 p-4">
         <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
           <div className="relative w-full sm:max-w-sm">
             <Search

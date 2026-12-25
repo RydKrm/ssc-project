@@ -14,18 +14,17 @@ export default function BlogIndexPage() {
   const categories = getAllCategories();
 
   return (
-    <div className="mx-auto max-w-5xl px-4 py-12 sm:px-6">
-      <header className="border-b border-border pb-6">
+    <div className="min-w-0">
+      <header className="rounded-3xl border border-border bg-surface p-6 shadow-xs sm:p-8">
         <p className="text-xs font-semibold uppercase tracking-wider text-accent">
           পাঠ সংগ্রহ
         </p>
-        <h1 className="mt-2 text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
+        <h1 className="mt-2 text-2xl font-bold tracking-tight text-foreground sm:text-3xl lg:text-4xl">
           SSC ও HSC বিজ্ঞান পাঠসমূহ
         </h1>
-        <p className="mt-3 max-w-2xl text-base text-muted">
-          মোট {toBanglaDigits(posts.length)}টি প্রকাশিত পাঠ। শ্রেণি (SSC / HSC)
-          অথবা বিষয় অনুযায়ী ফিল্টার করে প্রতিটি অধ্যায় অ্যানিমেশন ও
-          সিমুলেশনসহ পড়ুন।
+        <p className="mt-2.5 max-w-2xl text-sm leading-relaxed text-muted sm:text-base">
+          মোট {toBanglaDigits(posts.length)}টি প্রকাশিত পাঠ। বাম পাশের ড্রপডাউন
+          থেকে বিষয় ও অধ্যায় বেছে নিয়ে সরাসরি যেকোনো পাঠে যান, অথবা নিচে খুঁজুন।
         </p>
       </header>
 

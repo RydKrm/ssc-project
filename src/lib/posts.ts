@@ -80,6 +80,30 @@ export interface TrackContext {
   nextPost: PostSummary | null;
 }
 
+export interface SidebarPost {
+  slug: string;
+  title: string;
+  order: number;
+  level: PostSummary["level"];
+  interactive: boolean;
+}
+
+export interface SidebarTrack {
+  slug: string;
+  title: string;
+  order: number;
+  posts: SidebarPost[];
+}
+
+export interface SidebarSubject {
+  slug: string;
+  name: string;
+  englishName: string;
+  accent: string;
+  count: number;
+  tracks: SidebarTrack[];
+}
+
 function parseLeadingNumber(segment: string): {
   num: number | null;
   clean: string;
@@ -456,4 +480,41 @@ export const getAllCategories = cache(() => {
   }
 
   return Array.from(counts.values());
+});
+
+/**
+ * Returns a lightweight subject -> chapter -> post navigation tree for the blog sidebar.
+ */
+export const getNavigationTree = cache((): SidebarSubject[] => {
+  const categories = getAllCategories();
+
+  return categories.map((cat) => {
+    const tracks = getTracksByCategory(cat.slug)
+      .slice()
+      .sort((a, b) => {
+        if (a.order !== b.order) return a.order - b.order;
+        return a.slug.localeCompare(b.slug);
+      })
+      .map((track) => ({
+        slug: track.slug,
+        title: track.title,
+        order: track.order,
+        posts: track.posts.map((post) => ({
+          slug: post.slug,
+          title: post.title,
+          order: post.order,
+          level: post.level,
+          interactive: post.interactive,
+        })),
+      }));
+
+    return {
+      slug: cat.slug,
+      name: cat.name,
+      englishName: cat.englishName,
+      accent: cat.accent,
+      count: cat.count,
+      tracks,
+    };
+  });
 });

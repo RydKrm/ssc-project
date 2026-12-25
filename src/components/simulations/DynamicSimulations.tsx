@@ -1852,6 +1852,232 @@ export const EarthingSafetyScrollStory = dynamic(
   }
 );
 
+export const MagnetBasicsScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/MagnetBasicsScrollStory").then(
+      (mod) => mod.MagnetBasicsScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="চুম্বক ও মেরু স্ক্রল অ্যানিমেশন" />,
+  }
+);
+
+export const InsideMagnetDomainsScrollStory = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/InsideMagnetDomainsScrollStory"
+    ).then((mod) => mod.InsideMagnetDomainsScrollStory),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="চুম্বকের ভেতর ও ডোমেইন অ্যানিমেশন" />,
+  }
+);
+
+export const MagnetWorkingFieldScrollStory = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/MagnetWorkingFieldScrollStory"
+    ).then((mod) => mod.MagnetWorkingFieldScrollStory),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="চৌম্বক ক্ষেত্র ও বলরেখা অ্যানিমেশন" />,
+  }
+);
+
+export const MagnetIronAttractionScrollStory = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/MagnetIronAttractionScrollStory"
+    ).then((mod) => mod.MagnetIronAttractionScrollStory),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="লোহাকে আকর্ষণের কারণ অ্যানিমেশন" />,
+  }
+);
+
+export const MagnetizationScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/MagnetizationScrollStory").then(
+      (mod) => mod.MagnetizationScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="চুম্বকত্ব তৈরি ও নষ্ট অ্যানিমেশন" />,
+  }
+);
+
+export const OerstedDiscoveryScrollStory = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/OerstedDiscoveryScrollStory"
+    ).then((mod) => mod.OerstedDiscoveryScrollStory),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="অয়েরস্টেডের পরীক্ষা অ্যানিমেশন" />,
+  }
+);
+
+export const WireSolenoidFieldScrollStory = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/WireSolenoidFieldScrollStory"
+    ).then((mod) => mod.WireSolenoidFieldScrollStory),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="তার ও সলিনয়েডের চৌম্বক ক্ষেত্র অ্যানিমেশন" />,
+  }
+);
+
+export const MagneticForceOnWireScrollStory = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/MagneticForceOnWireScrollStory"
+    ).then((mod) => mod.MagneticForceOnWireScrollStory),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="তড়িৎবাহী তারে চৌম্বক বল অ্যানিমেশন" />,
+  }
+);
+
+export const ElectromagnetHistoryScrollStory = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/ElectromagnetHistoryScrollStory"
+    ).then((mod) => mod.ElectromagnetHistoryScrollStory),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="তাড়িতচুম্বক আবিষ্কারের ইতিহাস অ্যানিমেশন" />,
+  }
+);
+
+export const ElectricityToMagnetFieldScrollStory = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/ElectricityToMagnetFieldScrollStory"
+    ).then((mod) => mod.ElectricityToMagnetFieldScrollStory),
+  {
+    ssr: false,
+    loading: () => (
+      <LabSkeleton label="বিদ্যুৎ থেকে চৌম্বক ক্ষেত্র অ্যানিমেশন" />
+    ),
+  }
+);
+
+export const ElectromagnetControlScrollStory = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/ElectromagnetControlScrollStory"
+    ).then((mod) => mod.ElectromagnetControlScrollStory),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="তাড়িতচুম্বক নিয়ন্ত্রণ লাইভ ল্যাব" />,
+  }
+);
+
+export const DcMotorStructureScrollStory = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/DcMotorStructureScrollStory"
+    ).then((mod) => mod.DcMotorStructureScrollStory),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="ডিসি মোটরের গঠন অ্যানিমেশন" />,
+  }
+);
+
+export const DcMotorWorkingScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/DcMotorWorkingScrollStory").then(
+      (mod) => mod.DcMotorWorkingScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="ডিসি মোটরের কার্যপ্রণালী অ্যানিমেশন" />,
+  }
+);
+
+export const DcMotorDesignWhyScrollStory = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/DcMotorDesignWhyScrollStory"
+    ).then((mod) => mod.DcMotorDesignWhyScrollStory),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="ডিসি মোটরের গঠনের যৌক্তিকতা অ্যানিমেশন" />,
+  }
+);
+
+export const FaradayInductionScrollStory = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/FaradayInductionScrollStory"
+    ).then((mod) => mod.FaradayInductionScrollStory),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="ফ্যারাডের আবেশ পরীক্ষা অ্যানিমেশন" />,
+  }
+);
+
+export const FaradayLenzLawScrollStory = dynamic(
+  () =>
+    import("@/components/simulations/science/FaradayLenzLawScrollStory").then(
+      (mod) => mod.FaradayLenzLawScrollStory
+    ),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="ফ্যারাডে ও লেন্‌জের সূত্র অ্যানিমেশন" />,
+  }
+);
+
+export const InductionApplicationsScrollStory = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/InductionApplicationsScrollStory"
+    ).then((mod) => mod.InductionApplicationsScrollStory),
+  {
+    ssr: false,
+    loading: () => (
+      <LabSkeleton label="তড়িৎ চুম্বকীয় আবেশের ব্যবহার অ্যানিমেশন" />
+    ),
+  }
+);
+
+export const GeneratorStructureScrollStory = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/GeneratorStructureScrollStory"
+    ).then((mod) => mod.GeneratorStructureScrollStory),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="জেনারেটরের গঠন অ্যানিমেশন" />,
+  }
+);
+
+export const GeneratorWorkingScrollStory = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/GeneratorWorkingScrollStory"
+    ).then((mod) => mod.GeneratorWorkingScrollStory),
+  {
+    ssr: false,
+    loading: () => <LabSkeleton label="জেনারেটরের কার্যপ্রণালী অ্যানিমেশন" />,
+  }
+);
+
+export const GeneratorDesignWhyScrollStory = dynamic(
+  () =>
+    import(
+      "@/components/simulations/science/GeneratorDesignWhyScrollStory"
+    ).then((mod) => mod.GeneratorDesignWhyScrollStory),
+  {
+    ssr: false,
+    loading: () => (
+      <LabSkeleton label="জেনারেটরের গঠনের যৌক্তিকতা অ্যানিমেশন" />
+    ),
+  }
+);
+
 export const CapacitorBasicsScrollStory = dynamic(
   () =>
     import("@/components/simulations/science/CapacitorBasicsScrollStory").then(
